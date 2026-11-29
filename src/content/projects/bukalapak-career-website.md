@@ -2,6 +2,7 @@
 title: Careers website
 client: Bukalapak
 summary: Bukalapak’s careers site, written plain before the IPO. A personality quiz matched people to the values.
+cardSummary: "I wrote the go-to site for anyone who wanted to join."
 cardLabel: Read the careers website case
 order: 3
 tone: oxford

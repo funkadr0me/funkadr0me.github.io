@@ -30,6 +30,7 @@ const projects = defineCollection({
     blockText: optionalText,                // big text on the colour block
     role: optionalText,                     // e.g. "Design lead"; shown at the top of the case study
     cardRole: optionalText,                 // a few words, e.g. "UX writing lead"; shown after the client on the home card
+    cardSummary: optionalText,              // one short line for the home card; the summary stands in when empty
     timeline: optionalText,                 // facts at the top of the case study, under the role: when it ran
     team: optionalText,                     // who it was made with, by role (no names)
     outcome: optionalText,                  // one line on what came of it; sourced, or left blank

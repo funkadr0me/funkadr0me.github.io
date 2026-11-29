@@ -2,6 +2,7 @@
 title: Product tone and voice
 client: Bukalapak
 summary: Witty ads, a stiff app. I led the voice that joined them, and built it into the design system.
+cardSummary: "Witty ads, a stiff app. I led the voice that joined them."
 cardLabel: Read the tone and voice case
 order: 4
 tone: claret
