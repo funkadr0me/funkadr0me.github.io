@@ -9,8 +9,8 @@ import Button from '../components/Button.astro';
 import Email from '../components/Email.astro';
 import { resume, settings, RESUME_PDF } from '../data/site';
 
-const siteHost = new URL(Astro.site ?? 'https://funkadr0me.github.io').host;
-// The domain isn't chosen yet: a reserved ".example" address shows as plain text, a real one as a link.
+const siteHost = new URL(Astro.site ?? 'https://purnadyka.com').host;
+// A reserved ".example" address (a stand-in) shows as plain text, a real one as a link.
 const isPlaceholder = resume.website.endsWith('.example');
 const linkedinText = settings.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 
@@ -26,7 +26,8 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
         <li>{resume.location}</li>
         <li class="print-only"><Email /></li>
         <li class="print-only"><a href={settings.linkedin}>{linkedinText}</a></li>
-        <li class="print-only"><a href="/">{siteHost}</a></li>
+        {/* A full address: the PDF is printed from a local server, so a link to "/" would point there. */}
+        <li class="print-only"><a href={`https://${siteHost}/`}>{siteHost}</a></li>
       </ul>
       <p class="download no-print">
         <Button href={RESUME_PDF} download>Download resume (PDF)</Button>

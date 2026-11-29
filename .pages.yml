@@ -62,7 +62,7 @@ content:
         label: Email, the part before the @ (kept apart so bots can't read the address)
         type: string
       - name: emailDomain
-        label: Email, the part after the @ (e.g. gmail.com)
+        label: Email, the part after the @ (e.g. purnadyka.com)
         type: string
       - name: linkedin
         label: LinkedIn URL

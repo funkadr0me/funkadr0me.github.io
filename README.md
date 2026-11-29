@@ -43,8 +43,8 @@ src/
 
 ## Publishing (GitHub Pages)
 
-The site deploys to https://funkadr0me.github.io from the repository `funkadr0me/funkadr0me.github.io`.
-`.github/workflows/deploy.yml` builds and publishes on every push to `main`.
+The site lives at https://purnadyka.com and deploys from the repository `funkadr0me/funkadr0me.github.io`.
+`.github/workflows/deploy.yml` builds and publishes on every push to `main`. The old address, https://funkadr0me.github.io, redirects to the domain.
 
 One-time setup:
 
@@ -61,14 +61,13 @@ One-time setup:
 3. On GitHub: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. Watch the **Actions** tab; when the run is green the site is live.
 
-### Later: moving to your own domain
+### The domain
 
-Same repository, no other code changes:
-
-1. Set `site` in `astro.config.mjs` to `https://yourdomain.com`.
-2. Add `public/CNAME` containing only `yourdomain.com`.
-3. At your registrar: four A records for the bare domain → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; a CNAME for `www` → `funkadr0me.github.io` (check GitHub's Pages docs for the current addresses).
-4. Repository **Settings → Pages → Custom domain**: enter the domain, then tick **Enforce HTTPS** once offered. Optionally verify the domain under your account's **Settings → Pages**.
+1. `site` in `astro.config.mjs` is `https://purnadyka.com`. Canonical addresses, shared-link tags, the sitemap, robots.txt and the resume PDF follow it.
+2. The domain is registered at Hostinger and its DNS is at Cloudflare, with records set to **DNS only** (not proxied): four A records for `purnadyka.com` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; four AAAA records → 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153; a CNAME for `www` → `funkadr0me.github.io` (check GitHub's Pages docs for the current addresses).
+3. Repository **Settings → Pages → Custom domain**: `purnadyka.com`, with **Enforce HTTPS** ticked. No `public/CNAME` file is needed: GitHub ignores it when a workflow publishes the site.
+4. The domain is verified under the GitHub account's **Settings → Pages**, so nobody else can claim it; keep that TXT record.
+5. The address on the site, `shout@purnadyka.com`, is a forwarding address (Cloudflare Email Routing).
 
 ## Editing content (Pages CMS)
 
