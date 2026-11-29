@@ -121,6 +121,9 @@ content:
       - name: cardRole
         label: Short role on the home card, a few words (e.g. UX writing lead)
         type: string
+      - name: cardSummary
+        label: Home card line, one short sentence (the summary is used when empty)
+        type: string
       - name: timeline
         label: Timeline, shown under your role (e.g. January to July 2019)
         type: string

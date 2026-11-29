@@ -16,6 +16,7 @@ export type TagTone = 'claret' | 'oxford' | 'teal' | 'ink';
 export interface Project {
   client: string;
   cardRole?: string;        // a short role shown after the client on the home card
+  cardSummary?: string;     // one short line for the home card; `summary` stands in when empty
   title: string;
   summary: string;
   href: string;             // the write-up page, or the external link
@@ -105,6 +106,7 @@ export async function getProjects(): Promise<Project[]> {
     return {
       client: data.client,
       cardRole: data.cardRole,
+      cardSummary: data.cardSummary,
       title: data.title,
       summary: data.summary,
       href: writeUp ? workUrl(entry.id) : (data.link ?? '#work'),
