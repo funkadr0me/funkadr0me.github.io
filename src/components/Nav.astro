@@ -82,13 +82,21 @@ const links = [
       }
       mark(current);
     };
+    // Check on the next frame, and once more after things stop moving. Not only on scroll: the first check can
+    // run before the layout is final (iPhone Safari left "Work" underlined on the first screen), so the page
+    // loading, coming back from history or changing size asks again.
     let queued = false;
-    addEventListener('scroll', () => {
+    let settled = 0;
+    const recheck = () => {
+      clearTimeout(settled);
+      settled = window.setTimeout(update, 300);
       if (queued) return;
       queued = true;
       requestAnimationFrame(() => { queued = false; update(); });
-    }, { passive: true });
-    addEventListener('resize', update);
+    };
+    addEventListener('scroll', recheck, { passive: true });
+    for (const event of ['resize', 'load', 'pageshow']) addEventListener(event, recheck);
+    if ('ResizeObserver' in window) new ResizeObserver(recheck).observe(document.body);
     update();
   }
 </script>
