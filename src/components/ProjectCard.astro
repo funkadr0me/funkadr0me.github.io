@@ -122,6 +122,18 @@ const cardSizes = '(max-width: 40rem) calc(100vw - 32px), (max-width: 72rem) 50v
     .card.strip { grid-template-columns: minmax(0, 1fr); align-items: start; }
     .strip .summary, .strip .links { grid-column: 1; grid-row: auto; }
   }
+  /* Two strips share the row (the advertising archive and the Jalan Sesama case, home.css `.strips.pair`):
+     each takes half, with its name and main link only, so the row keeps one strip's height. A full second
+     strip under the first left Work 2px past one 1440 x 900 screen. */
+  @media (min-width: 40rem) {
+    :global(.strips.pair) > .card.strip { grid-column: auto; grid-template-columns: minmax(0, 1fr) auto; }
+    :global(.strips.pair) > .strip .summary, :global(.strips.pair) > .strip .go-second { display: none; }
+    :global(.strips.pair) > .strip .links { grid-column: 2; }
+  }
+  @media (min-width: 40rem) and (max-width: 60rem) {
+    :global(.strips.pair) > .card.strip { grid-template-columns: minmax(0, 1fr); }
+    :global(.strips.pair) > .strip .links { grid-column: 1; }
+  }
 
   /* Row: the earlier work on the advertising page. */
   .row {

@@ -182,6 +182,11 @@ html.motion:has(.hero) { scroll-snap-type: y proximity; }
   row-gap: var(--space-md);
 }
 .index.cards.five { grid-template-columns: repeat(5, minmax(0, 1fr)); row-gap: var(--space-gutter); }
+/* The strips under a full row: one across the grid, or two side by side (`.pair`: the advertising archive and
+   the Jalan Sesama case, name and link each, ProjectCard.astro). On a phone each is a card like the rest. */
+.strips { grid-column: 1 / -1; display: grid; column-gap: var(--gap-columns); row-gap: var(--space-md); }
+.strips.pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 40rem) { .strips { display: contents; } }
 @media (max-width: 80rem) {
   .index.cards.five { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-md); }
 }

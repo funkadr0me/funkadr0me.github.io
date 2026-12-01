@@ -12,11 +12,12 @@ const projects = await getProjects();
 const portrait = settings.portrait ? await responsive(settings.portrait, PORTRAIT_WIDTHS) : undefined;
 // Earlier work lives on its own page (/work/advertising-and-scriptwriting/), reached from the archive row.
 const current = projects.filter((project) => project.era === 'now');
-// The case cards share one row on a wide screen: four across, five once there are five. The archive (`strip`) is a
-// card in that row while the row has room; once the cases fill it, it becomes a slim strip under them.
+// The case cards share one row on a wide screen: four across, five once there are five. A `strip` project (the
+// advertising archive, the Jalan Sesama case) is a card in that row while the row has room; once the cases fill it,
+// the strips share one slim row under them, side by side.
 const cases = current.filter((project) => !project.strip);
+const strips = current.filter((project) => project.strip);
 const stripped = cases.length >= 4;
-const work = [...cases, ...current.filter((project) => project.strip)];
 const writing = await getWriting();
 const writingSection = writing.length >= WRITING_SECTION_MIN; // otherwise the pieces get a line in the About band
 
@@ -58,7 +59,12 @@ const parts = (value: string) => value.split(' · ');
   <section class="container section" id="work">
     <SectionHeader title="Words at work">Product writing since 2018, ads before that</SectionHeader>
     <div class:list={['index cards', { five: stripped && cases.length >= 5 }]}>
-      {work.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} strip={stripped && project.strip} />)}
+      {cases.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} />)}
+      {stripped ? (
+        <div class:list={['strips', { pair: strips.length > 1 }]}>
+          {strips.map((project, i) => <ProjectCard project={project} index={cases.length + i} strip />)}
+        </div>
+      ) : strips.map((project, i) => <ProjectCard project={project} index={cases.length + i} />)}
     </div>
     <ScrollCue href="#about" label="Next: About" />
   </section>
