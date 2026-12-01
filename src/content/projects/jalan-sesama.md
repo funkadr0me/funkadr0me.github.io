@@ -6,8 +6,8 @@ order: 15
 era: earlier
 tone: ink
 blockText: '2009'
-image: /images/work/jalan-sesama/cover.jpg
-imageAlt: The Jalan Sesama writing team behind a picket fence on the set, with Elmo, Tantan and other Muppets of the show
+image: /images/work/jalan-sesama/set-writers-group.jpg
+imageAlt: The Jalan Sesama writers on set with Momon, an orange Muppet, and guest star Cinta Laura in a pink costume
 tags:
 - label: Scriptwriting
   tone: ink
