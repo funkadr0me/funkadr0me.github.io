@@ -165,7 +165,7 @@ Season 3
 
 - Oh Burung Berkicaulah (Oh bird, please chirp): Putri's loud radio drowns out the morning birdsong. [Watch](https://youtu.be/JmrBongdw7k)
 - Kamuflase Jabrik (Jabrik's camouflage): on Jabrik's birthday, everyone seems to have forgotten. [Watch](https://youtu.be/IcqGJA3eXVs)
-- Daun dan Ranting (Leaves and branches). [Watch](https://youtu.be/oDMNXLoMUWg)
+- Daun dan Ranting (Leaves and branches): Pak Dalang tells Jabrik the tale of a young rhino warrior, whose eager help keeps making things worse, but who never stops trying. [Watch](https://youtu.be/oDMNXLoMUWg)
 - Lari Momon Lari (Run, Momon, run): at the neighborhood games, Momon, last year's sack-race winner, wants to win again. [Watch](https://youtu.be/9DCmj_iMhyY)
 - Petualangan Balon Udara (The hot air balloon adventure): after a story about a hot air balloon, Putri imagines flying one. [Watch](https://youtu.be/R1hJK-roAmo)
 
