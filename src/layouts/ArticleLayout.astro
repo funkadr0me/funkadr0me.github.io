@@ -145,21 +145,48 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
   /* A figure wider than the text column (the same width as .shots). */
   .prose > :global(figure.wide) { max-width: none; margin-inline: 0; }
 
-  /* A script excerpt (a scriptwriting case): a page under a hairline border, the way a script reads.
-     Character cues in small capitals by letter-spacing (weight 400 only), stage directions quieter,
-     each line of Indonesian dialogue followed by its English gloss. */
-  .prose :global(.script-page) { padding: var(--space-margin); border: 1px solid var(--tertiary); border-radius: var(--radius-md); }
+  /* A script excerpt (a scriptwriting case), set like a script page: a white sheet with a hairline edge
+     (no shadow), screenplay layout in Courier (a system face, so nothing is added to the licensed webfonts):
+     scene heading and stage directions across the page, character cues indented, dialogue in a narrower
+     column, the page number top right. The English glosses are the one thing not on the original page,
+     so they are set in the site's sans, quieter, like notes in the margin. */
+  .prose :global(.script-page) {
+    position: relative;
+    padding: 48px 56px 56px;
+    background: #fff;
+    color: #1A1A1A;
+    border: 1px solid var(--tertiary);
+    border-radius: 2px;
+    font-family: "Courier Prime", "Courier New", Courier, monospace;
+    font-size: 15px;
+    line-height: 1.45;
+  }
   .prose :global(.script-page p) { margin: 0; }
-  .prose :global(.script-page .slug) { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-sm); }
-  .prose :global(.script-page .action) { font-size: 14px; line-height: 20px; color: var(--secondary); margin-block: var(--space-sm); }
-  .prose :global(.script-page .cue) { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin-top: var(--space-sm); padding-left: 25%; }
-  .prose :global(.script-page .line), .prose :global(.script-page .gloss) { padding-left: 12.5%; padding-right: 12.5%; }
-  .prose :global(.script-page .dir) { color: var(--secondary); }
-  .prose :global(.script-page .gloss) { font-size: 14px; line-height: 20px; color: var(--secondary); }
+  .prose :global(.script-page .page-no) { position: absolute; top: 24px; right: 32px; }
+  .prose :global(.script-head) { display: grid; grid-template-columns: max-content 1fr; column-gap: 1.5ch; margin: 0 0 2.2em; }
+  .prose :global(.script-head dt) { margin: 0; }
+  .prose :global(.script-head dt::after) { content: ":"; }
+  .prose :global(.script-head dd) { margin: 0; }
+  .prose :global(.script-page .slug) { margin-bottom: 1.45em; }
+  .prose :global(.script-page .action) { margin-bottom: 1.45em; }
+  .prose :global(.script-page .speech) { margin-bottom: 1.45em; padding-left: 18%; max-width: 32em; }
+  .prose :global(.script-page .who) { padding-left: 22%; position: relative; }
+  .prose :global(.script-page .who .no) { position: absolute; left: -18%; margin-left: -0.5ch; transform: translateX(-100%); }
+  .prose :global(.script-page .paren) { padding-left: 11%; }
+  .prose :global(.script-page .gloss) {
+    margin-top: 4px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--secondary);
+  }
   @media (max-width: 40rem) {
-    .prose :global(.script-page) { padding: var(--space-sm); }
-    .prose :global(.script-page .cue) { padding-left: 0; }
-    .prose :global(.script-page .line), .prose :global(.script-page .gloss) { padding-inline: 0; }
+    .prose :global(.script-page) { padding: 40px 20px 32px; font-size: 13px; }
+    .prose :global(.script-page .page-no) { top: 16px; right: 20px; }
+    .prose :global(.script-page .speech) { padding-left: 10%; }
+    .prose :global(.script-page .who) { padding-left: 15%; }
+    .prose :global(.script-page .who .no) { position: static; transform: none; margin: 0 1ch 0 0; }
+    .prose :global(.script-page .paren) { padding-left: 7%; }
   }
 
   /* A credit line under a case study (production companies, partners, trademarks): small and quiet, under a hairline. */

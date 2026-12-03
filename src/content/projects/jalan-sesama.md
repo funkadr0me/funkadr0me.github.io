@@ -85,31 +85,26 @@ A Muppet also needs a human to close the gap. In my stories, people shake the Mu
 And I wrote around each Muppet's limits. Putri is small, with small, almost decorative hands, so anything she holds or anywhere she goes might need a human performer's help. My favorite to write for was Jabrik: chaotic, and still adorable. He even talks about himself by name, like a toddler does.
 
 <figure class="script">
-  <div class="script-page">
-    <p class="slug">EXT. JALAN SESAMA – DAY</p>
-    <p class="action">Jabrik and Putri walk along with their balloons, happy.</p>
-    <p class="cue">Putri</p>
-    <p class="line"><span class="dir">(to camera)</span> <span lang="id">Oh hai teman, aku dan Jabrik baru saja diberi balon-balon ini oleh Pak Bagus!</span></p>
-    <p class="gloss">Oh hi, friends! Pak Bagus just gave Jabrik and me these balloons!</p>
-    <p class="cue">Jabrik</p>
-    <p class="line"><span class="dir">(to camera)</span> <span lang="id">Lihat… Keren yaa balonnya…</span></p>
-    <p class="gloss">Look… Cool balloons, huh…</p>
-    <p class="action">Jabrik's balloon brushes a sharp branch. Pop!</p>
-    <p class="cue">Jabrik &amp; Putri</p>
-    <p class="line"><span class="dir">(startled)</span> <span lang="id">Suara apa itu?!</span></p>
-    <p class="gloss">What was that?!</p>
-    <p class="cue">Jabrik</p>
-    <p class="line"><span class="dir">(sad)</span> <span lang="id">Huhuhuhu… itu balon Jabrik satu-satunya… huhuhuhu…</span></p>
-    <p class="gloss">Boo-hoo… that was Jabrik's only balloon…</p>
-    <p class="action">Putri pats Jabrik on the back.</p>
-    <p class="cue">Putri</p>
-    <p class="line"><span lang="id">Tenang Jabrik, tidak usah sedih… nih, satu balonku buat kamu…</span></p>
-    <p class="gloss">It's okay, Jabrik, don't be sad… here, one of my balloons is for you…</p>
-    <p class="cue">Jabrik</p>
-    <p class="line"><span class="dir">(moved)</span> <span lang="id">Te… te… terima kasih, Put! Kamu baik sekali.</span></p>
-    <p class="gloss">Th… th… thank you, Put! You're so kind.</p>
+  <div class="script-page" lang="id">
+    <p class="page-no">1.</p>
+    <dl class="script-head">
+      <dt>Script ID</dt><dd>INDO-04-STU-4100</dd>
+      <dt>Title</dt><dd>Hati Jabrik Untuk Putri (Part 1)</dd>
+      <dt>Writer</dt><dd>Purna Dyka Anantha / DA</dd>
+      <dt>Draft</dt><dd>2 – NY rev, October 8, 2009</dd>
+    </dl>
+    <p class="slug">EXT. – JALAN SESAMA – DAY</p>
+    <p class="action" lang="en">JABRIK AND PUTRI WALK ALONG WITH THEIR BALLOONS. THEY LOOK HAPPY.</p>
+    <div class="speech"><p class="who"><span class="no">1.</span>PUTRI</p><p class="paren">(TO CAM)</p><p class="line">Oh hai teman, aku dan Jabrik baru saja diberi balon-balon ini oleh Pak Bagus!</p><p class="gloss" lang="en">Oh hi, friends! Pak Bagus just gave Jabrik and me these balloons!</p></div>
+    <div class="speech"><p class="who"><span class="no">2.</span>JABRIK</p><p class="paren">(TO CAM)</p><p class="line">Lihat… Keren yaa balonnya…</p><p class="gloss" lang="en">Look… Cool balloons, huh…</p></div>
+    <p class="action" lang="en">JABRIK’S BALLOON BRUSHES A SHARP BRANCH. POP!</p>
+    <div class="speech"><p class="who"><span class="no">3.</span>JABRIK &amp; PUTRI</p><p class="paren">(STARTLED)</p><p class="line">Suara apa itu?!!</p><p class="gloss" lang="en">What was that?!</p></div>
+    <div class="speech"><p class="who"><span class="no">4.</span>JABRIK</p><p class="paren">(SAD)</p><p class="line">Huhuhuhu… itu balon Jabrik satu-satunya… huhuhuhu…</p><p class="gloss" lang="en">Boo-hoo… that was Jabrik’s only balloon…</p></div>
+    <p class="action" lang="en">PUTRI PATS JABRIK ON THE BACK.</p>
+    <div class="speech"><p class="who"><span class="no">5.</span>PUTRI</p><p class="line">Tenang Jabrik, tidak usah sedih… nih, satu balonku buat kamu…</p><p class="gloss" lang="en">It’s okay, Jabrik, don’t be sad… here, one of my balloons is for you…</p></div>
+    <div class="speech"><p class="who"><span class="no">8.</span>JABRIK</p><p class="paren">(MOVED)</p><p class="line">Te.. te.. terimakasih Put! Kamu baik sekali.</p><p class="gloss" lang="en">Th.. th.. thank you, Put! You’re so kind.</p></div>
   </div>
-  <figcaption>From my script for "Hati Jabrik Untuk Putri" (Jabrik's heart for Putri), part 1, as approved by Sesame Workshop in October 2009. Stage directions translated, dialogue glossed. <a href="https://youtu.be/983BDQ1Za_g">Watch the episode</a></figcaption>
+  <figcaption>From my script for “Hati Jabrik Untuk Putri” (Jabrik’s heart for Putri), part 1, as approved by Sesame Workshop in October 2009. Stage directions translated, dialogue glossed, a few lines left out. <a href="https://youtu.be/983BDQ1Za_g">Watch the episode</a></figcaption>
 </figure>
 
 <figure>
@@ -151,13 +146,13 @@ Season 2
 - Olahraga Pagi Keluarga Pak Bagus (The Bagus family's morning exercise): Putri joins the family's morning workout, counting to four. [Watch](https://youtu.be/OO-3ZnQ1U2g)
 - Belajar Menggosok Gigi (Learning to brush your teeth): Momon doesn't know how to brush his teeth, so Andien shows him in a song. [Watch](https://youtu.be/eZBcipguKt4)
 - Cuaca Oh Cuaca (The weather, oh the weather): a hike up the hill depends on the weather report. [Watch](https://youtu.be/wJqHf-EisHY)
-- Nyanyian Buah (The fruit song), written with another writer. [Watch](https://youtu.be/zqL0G0X5I88)
+- Nyanyian Buah (The fruit song): a song-only segment, written with another writer. [Watch](https://youtu.be/zqL0G0X5I88)
 - Band JS Rock! (The JS rock band): the band plays a song about saying sorry, and Putri sings it in different Indonesian languages. [Watch](https://youtu.be/96ROnlkjkno)
 - Kembalikan, Momon! (Give it back, Momon!): Momon borrows Jabrik's toy plane, and Jabrik isn't sure how to ask for it back. [Watch](https://youtu.be/qtyF5Bfsk6c)
 - Kipas-kipas Cari Angin (Fan): on a hot day, Momon builds a super fan powered by a bicycle, and someone has to pedal. [Watch](https://youtu.be/vROqgKycNPE)
 - Tumbuh atau Tidak? (Grow or not?): Momon plants a tennis ball, hoping for a tennis-ball tree. [Watch](https://youtu.be/DFdX-d6Yyvw)
 - Hacimm!: Jabrik's sneeze sends things flying, and Putri reminds Jabrik how to cover a sneeze. [Watch](https://youtu.be/jq-K1cSD4r0)
-- Ayo Tendang! (Come on, kick!): soccer practice, to play like the footballer Mutia Datau. [Watch](https://youtu.be/DN9zaCPg5QI)
+- Ayo Tendang! (Come on, kick!): Putri practices soccer to play like the footballer Mutia Datau. [Watch](https://youtu.be/DN9zaCPg5QI)
 - Ssst...: in the reading garden, Momon learns to speak softly. [Watch](https://youtu.be/-2jQchbkyEk)
 - Ayunan Pertama Tantan (Tantan's first swing): Tantan is scared to swing for the first time. [Watch](https://youtu.be/bP6DAzGwEMM)
 - Tantan Potong Rambut (Tantan gets a haircut): Tantan's hair keeps falling over her eyes, but she doesn't want a haircut. [Watch](https://youtu.be/m3FnaXPZjF0)
