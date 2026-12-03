@@ -91,7 +91,7 @@ And I wrote around each Muppet's limits. Putri is small, with small, almost deco
 
 ## On air, and on disc
 
-From Season 2 to Season 4, 25 of my stories went on air on Trans 7. I also wrote song lyrics, like "Menggosok Gigi" (Brushing teeth), sung by the jazz singer Andien (I picked her from a list of performers), and Putri's sorry song, in which she says sorry in different Indonesian languages.
+From Season 2 to Season 4, 25 of my stories went on air on Trans 7. I also wrote song lyrics, like "Menggosok Gigi" (Brushing teeth), sung by the jazz singer Andien, and Putri's sorry song, in which she says sorry in different Indonesian languages.
 
 "Ayunan Pertama Tantan" (Tantan's first swing) was made into a DVD. "Lari Momon Lari" (Run, Momon, run) was nominated for Best Preschool Education Programme at the 2011 Asian Television Awards.
 
