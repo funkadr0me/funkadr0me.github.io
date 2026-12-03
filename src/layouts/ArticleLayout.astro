@@ -145,6 +145,23 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
   /* A figure wider than the text column (the same width as .shots). */
   .prose > :global(figure.wide) { max-width: none; margin-inline: 0; }
 
+  /* A script excerpt (a scriptwriting case): a page under a hairline border, the way a script reads.
+     Character cues in small capitals by letter-spacing (weight 400 only), stage directions quieter,
+     each line of Indonesian dialogue followed by its English gloss. */
+  .prose :global(.script-page) { padding: var(--space-margin); border: 1px solid var(--tertiary); border-radius: var(--radius-md); }
+  .prose :global(.script-page p) { margin: 0; }
+  .prose :global(.script-page .slug) { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-sm); }
+  .prose :global(.script-page .action) { font-size: 14px; line-height: 20px; color: var(--secondary); margin-block: var(--space-sm); }
+  .prose :global(.script-page .cue) { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; margin-top: var(--space-sm); padding-left: 25%; }
+  .prose :global(.script-page .line), .prose :global(.script-page .gloss) { padding-left: 12.5%; padding-right: 12.5%; }
+  .prose :global(.script-page .dir) { color: var(--secondary); }
+  .prose :global(.script-page .gloss) { font-size: 14px; line-height: 20px; color: var(--secondary); }
+  @media (max-width: 40rem) {
+    .prose :global(.script-page) { padding: var(--space-sm); }
+    .prose :global(.script-page .cue) { padding-left: 0; }
+    .prose :global(.script-page .line), .prose :global(.script-page .gloss) { padding-inline: 0; }
+  }
+
   /* A credit line under a case study (production companies, partners, trademarks): small and quiet, under a hairline. */
   .prose > :global(.credit) { margin-top: 3em; padding-top: var(--space-sm); border-top: 1px solid var(--tertiary); font-size: 14px; line-height: 20px; color: var(--secondary); }
 

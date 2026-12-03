@@ -68,7 +68,7 @@ Each writer owed the same number of scripts a season. When one ran short of idea
 
 ## Short, loud and over again
 
-That rule shaped every line. When I wrote "Tantan Travels!", a song about Tantan swinging around on a vine, New York asked me to make the lyrics even simpler. Repeating a line was fine, as long as it stayed simple. They also asked me to swing Tantan past Indonesian landmarks, like Borobudur and Monas, instead of a generic beach.
+That rule shaped every line. When I wrote "Tantan Travels!", a song about Tantan swinging around on a vine, New York asked me to make the lyrics even simpler. Repeating a line was fine, as long as it stayed simple. They also asked me to swing Tantan past Indonesian landmarks instead of a generic beach. In the song that aired, Tantan swings to Monas in Jakarta, Jam Gadang in Bukittinggi and the highest peak in Papua.
 
 <figure class="clip">
   <video src="/images/work/jalan-sesama/putri-fish-dance.mp4" poster="/images/work/jalan-sesama/putri-fish-dance.jpg" width="450" height="360" muted loop playsinline preload="none" aria-label="Putri, in a yellow hat, announces a fish-calling dance and dances beside Pak Bagus on a fishing dock"></video>
@@ -82,7 +82,35 @@ A Muppet also needs a human to close the gap. In my stories, people shake the Mu
   <figcaption>Putri lends Icha her hat in "Hari Pertama Icha Sekolah" (Icha's first day of school). <a href="https://youtu.be/1nxJPb5VPLg">Watch the episode</a></figcaption>
 </figure>
 
-And I wrote around each Muppet's limits. Putri is small, with small, almost decorative hands, so anything she holds or anywhere she goes might need a human performer's help. My favorite to write for was Jabrik: chaotic, and still adorable.
+And I wrote around each Muppet's limits. Putri is small, with small, almost decorative hands, so anything she holds or anywhere she goes might need a human performer's help. My favorite to write for was Jabrik: chaotic, and still adorable. He even talks about himself by name, like a toddler does.
+
+<figure class="script">
+  <div class="script-page">
+    <p class="slug">EXT. JALAN SESAMA – DAY</p>
+    <p class="action">Jabrik and Putri walk along with their balloons, happy.</p>
+    <p class="cue">Putri</p>
+    <p class="line"><span class="dir">(to camera)</span> <span lang="id">Oh hai teman, aku dan Jabrik baru saja diberi balon-balon ini oleh Pak Bagus!</span></p>
+    <p class="gloss">Oh hi, friends! Pak Bagus just gave Jabrik and me these balloons!</p>
+    <p class="cue">Jabrik</p>
+    <p class="line"><span class="dir">(to camera)</span> <span lang="id">Lihat… Keren yaa balonnya…</span></p>
+    <p class="gloss">Look… Cool balloons, huh…</p>
+    <p class="action">Jabrik's balloon brushes a sharp branch. Pop!</p>
+    <p class="cue">Jabrik &amp; Putri</p>
+    <p class="line"><span class="dir">(startled)</span> <span lang="id">Suara apa itu?!</span></p>
+    <p class="gloss">What was that?!</p>
+    <p class="cue">Jabrik</p>
+    <p class="line"><span class="dir">(sad)</span> <span lang="id">Huhuhuhu… itu balon Jabrik satu-satunya… huhuhuhu…</span></p>
+    <p class="gloss">Boo-hoo… that was Jabrik's only balloon…</p>
+    <p class="action">Putri pats Jabrik on the back.</p>
+    <p class="cue">Putri</p>
+    <p class="line"><span lang="id">Tenang Jabrik, tidak usah sedih… nih, satu balonku buat kamu…</span></p>
+    <p class="gloss">It's okay, Jabrik, don't be sad… here, one of my balloons is for you…</p>
+    <p class="cue">Jabrik</p>
+    <p class="line"><span class="dir">(moved)</span> <span lang="id">Te… te… terima kasih, Put! Kamu baik sekali.</span></p>
+    <p class="gloss">Th… th… thank you, Put! You're so kind.</p>
+  </div>
+  <figcaption>From my script for "Hati Jabrik Untuk Putri" (Jabrik's heart for Putri), part 1, as approved by Sesame Workshop in October 2009. Stage directions translated, dialogue glossed. <a href="https://youtu.be/983BDQ1Za_g">Watch the episode</a></figcaption>
+</figure>
 
 <figure>
   <img src="/images/work/jalan-sesama/set-tantan-putri.jpg" alt="Tantan the orangutan and Putri on the Jalan Sesama street set, by a picket fence and a small house" loading="lazy" style="max-width: 480px" />
@@ -114,5 +142,41 @@ In "Tantan's first swing," Tantan is too scared to let go of the vine. Then a fr
 Years later, I write for apps, not Muppets. But a product is a step away from human too, and the same rules hold: short, clear, kind, and said again when it matters.
 
 That was my first swing, too.
+
+## All 25 stories
+
+Season 2
+
+- Ketuk Pintu Dulu (Knock first): Jabrik brings Tantan a treat, and remembers to knock first. [Watch](https://youtu.be/2opbAZSQpcE)
+- Olahraga Pagi Keluarga Pak Bagus (The Bagus family's morning exercise): Putri joins the family's morning workout, counting to four. [Watch](https://youtu.be/OO-3ZnQ1U2g)
+- Belajar Menggosok Gigi (Learning to brush your teeth): Momon doesn't know how to brush his teeth, so Andien shows him in a song. [Watch](https://youtu.be/eZBcipguKt4)
+- Cuaca Oh Cuaca (The weather, oh the weather): a hike up the hill depends on the weather report. [Watch](https://youtu.be/wJqHf-EisHY)
+- Nyanyian Buah (The fruit song), written with another writer. [Watch](https://youtu.be/zqL0G0X5I88)
+- Band JS Rock! (The JS rock band): the band plays a song about saying sorry, and Putri sings it in different Indonesian languages. [Watch](https://youtu.be/96ROnlkjkno)
+- Kembalikan, Momon! (Give it back, Momon!): Momon borrows Jabrik's toy plane, and Jabrik isn't sure how to ask for it back. [Watch](https://youtu.be/qtyF5Bfsk6c)
+- Kipas-kipas Cari Angin (Fan): on a hot day, Momon builds a super fan powered by a bicycle, and someone has to pedal. [Watch](https://youtu.be/vROqgKycNPE)
+- Tumbuh atau Tidak? (Grow or not?): Momon plants a tennis ball, hoping for a tennis-ball tree. [Watch](https://youtu.be/DFdX-d6Yyvw)
+- Hacimm!: Jabrik's sneeze sends things flying, and Putri reminds Jabrik how to cover a sneeze. [Watch](https://youtu.be/jq-K1cSD4r0)
+- Ayo Tendang! (Come on, kick!): soccer practice, to play like the footballer Mutia Datau. [Watch](https://youtu.be/DN9zaCPg5QI)
+- Ssst...: in the reading garden, Momon learns to speak softly. [Watch](https://youtu.be/-2jQchbkyEk)
+- Ayunan Pertama Tantan (Tantan's first swing): Tantan is scared to swing for the first time. [Watch](https://youtu.be/bP6DAzGwEMM)
+- Tantan Potong Rambut (Tantan gets a haircut): Tantan's hair keeps falling over her eyes, but she doesn't want a haircut. [Watch](https://youtu.be/m3FnaXPZjF0)
+- Tantan Berkeliling (Tantan travels!): a song about swinging across Indonesia on a vine. [Watch](https://youtu.be/h8p787LJDDg)
+- 3 Ksatria &amp; 3 Tugas Mulia (Three knights and three noble tasks): after a story, three friends play knights who must do three good deeds. [Watch](https://youtu.be/cjipsmXL4Ho)
+- Konser Hewan (Animal concert): the cow loses her voice just before the animal concert. [Watch](https://youtu.be/q-cB-YhNWME)
+- Hari Pertama Icha Sekolah (Icha's first day of school): Icha is ready for school, except for her hat. [Watch](https://youtu.be/1nxJPb5VPLg)
+
+Season 3
+
+- Oh Burung Berkicaulah (Oh bird, please chirp): Putri's loud radio drowns out the morning birdsong. [Watch](https://youtu.be/JmrBongdw7k)
+- Kamuflase Jabrik (Jabrik's camouflage): on Jabrik's birthday, everyone seems to have forgotten. [Watch](https://youtu.be/IcqGJA3eXVs)
+- Daun dan Ranting (Leaves and branches). [Watch](https://youtu.be/oDMNXLoMUWg)
+- Lari Momon Lari (Run, Momon, run): at the neighborhood games, Momon, last year's sack-race winner, wants to win again. [Watch](https://youtu.be/9DCmj_iMhyY)
+- Petualangan Balon Udara (The hot air balloon adventure): after a story about a hot air balloon, Putri imagines flying one. [Watch](https://youtu.be/R1hJK-roAmo)
+
+Season 4
+
+- Hati Jabrik Untuk Putri (Jabrik's heart for Putri): when Jabrik's balloon pops, Putri gives one of hers, and Jabrik wants to thank her. [Watch](https://youtu.be/983BDQ1Za_g)
+- Memancing Kesabaran (Fishing for patience): Putri goes fishing with Pak Bagus and can't wait for a bite. [Watch](https://youtu.be/VtPDkASgx6o)
 
 <p class="credit">Jalan Sesama was produced by PT Creative Indigo Production with Sesame Workshop, made possible in part by the American people through the United States Agency for International Development (USAID), and aired on Trans 7 from February 2008. Sesame Street and its characters are trademarks of Sesame Workshop. Clips and stills are from the show's official YouTube channel; the photos are my own.</p>
