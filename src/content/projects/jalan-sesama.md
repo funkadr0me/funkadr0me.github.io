@@ -53,16 +53,18 @@ Reading between the lines, this was our own twist. Sesame Street in New York tel
 
 ## Script surgery
 
-Every story started as a storyline and went through three checks: our head writer, a script surgery ("bedah skrip") with the producers, directors and Education & Research, and a call with Sesame Workshop's producers and consulting writers.
-
-In the surgery, we took a script apart line by line. Is it fun? Does it teach? Can production make it (the Muppets can't do much)? Does it meet Sesame Workshop's bar? A pile of notes could mean a full rewrite.
+Every story started as a storyline: my pitch to our head writer. She sent it back with notes. Sometimes I had to fix the storyline first, and sometimes I could go straight to the script. Then the script went around the same loop.
 
 <figure>
   <img src="/images/work/jalan-sesama/storyline-super-putri-notes.jpg" alt="A printed storyline titled Super Putri Saves Our Days, writer Purna D. Anantha (DA), covered in handwritten notes in blue ink and stamped Received, August 4, 2008" loading="lazy" style="max-width: 480px" />
   <figcaption>My storyline for "Super Putri Saves Our Days," with our head writer's notes, August 2008.</figcaption>
 </figure>
 
-On this one, our head writer asked for the goal (helping) to be in the words: "Siapa yang membantu?" (Who helped?), said again and again. Sometimes New York stepped in too. In August 2008, Molly and her team cut lines from my "Tantan Gets a Haircut" and added a few to make the story clearer.
+On this storyline, she asked for the goal (helping) to be in the words: "Siapa yang membantu?" (Who helped?), said again and again.
+
+Once she approved a script, it went to "the council": a script surgery ("bedah skrip") with the producers, directors and Education & Research. We took the script apart line by line. Is it fun? Does it teach? Can production make it (the Muppets can't do much)? Does it meet Sesame Workshop's bar? A pile of notes could mean a full rewrite.
+
+Then came a call with Sesame Workshop's producers and consulting writers in New York, and sometimes they stepped in too. In August 2008, Molly and her team cut lines from my "Tantan Gets a Haircut" and added a few to make the story clearer.
 
 Each writer owed the same number of scripts a season. When one ran short of ideas, or kept getting sent back, two of us joined forces. Some writers had a knack for touching stories, others for physical ones, so we wrote together instead of competing.
 
