@@ -40,7 +40,7 @@ Cute wasn't enough. The Muppets had to feel real.
 
 ## Learning to write for Sesame
 
-In January 2008, a few weeks after I joined, the writers flew to New Delhi for a two-week workshop. Our head writer, <a href="https://id.linkedin.com/in/trusye-sutrasno-0ab41017">Trusye Sutrasno</a>, and <a href="https://muppet.fandom.com/wiki/Molly_Boylan">Molly Boylan</a>, a Sesame Street writer since 1989, ran the session for new writers.
+In January 2008, a few weeks after I joined, the writers flew to New Delhi for a two-week workshop. Our head writer, <a href="https://id.linkedin.com/in/trusye-sutrasno-0ab41017">Trusye Sutrasno</a>, and <a href="https://muppet.fandom.com/wiki/Molly_Boylan">Molly Boylan</a>, a Sesame Street writer since 1989, ran the sessions for all writers.
 
 <figure>
   <img src="/images/work/jalan-sesama/india-galli-galli-sim-sim.jpg" alt="Three Jalan Sesama writers posing by a signed poster of Galli Galli Sim Sim, the Indian Sesame Street" loading="lazy" style="max-width: 480px" />
