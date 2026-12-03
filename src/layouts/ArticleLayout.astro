@@ -145,6 +145,9 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
   /* A figure wider than the text column (the same width as .shots). */
   .prose > :global(figure.wide) { max-width: none; margin-inline: 0; }
 
+  /* A credit line under a case study (production companies, partners, trademarks): small and quiet, under a hairline. */
+  .prose > :global(.credit) { margin-top: 3em; padding-top: var(--space-sm); border-top: 1px solid var(--tertiary); font-size: 14px; line-height: 20px; color: var(--secondary); }
+
   /* A short muted clip in place of a GIF (scripts/clips.ts plays it while on screen, with motion on).
      The sources are 450px wide, so a clip keeps to that, and its pause button sits on the picture's
      top right corner on a paper chip, readable over any frame. */

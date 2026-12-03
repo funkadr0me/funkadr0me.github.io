@@ -1,8 +1,8 @@
 ---
 title: Writing for Muppets
 client: Jalan Sesama (Sesame Street in Indonesia)
-summary: Over three seasons, I wrote 25 Muppet stories and song lyrics for Jalan Sesama, Sesame Street in Indonesia. My toughest users were three years old.
-cardSummary: "Three seasons of Muppet stories. My toughest users were three."
+summary: Over three seasons, I wrote 25 Muppet stories and song lyrics for Jalan Sesama, Sesame Street in Indonesia, for children aged three to six.
+cardSummary: "Three seasons of Muppet stories for Sesame Street in Indonesia."
 cardLabel: Read the Muppets case
 order: 7
 era: now
@@ -114,3 +114,5 @@ In "Tantan's first swing," Tantan is too scared to let go of the vine. Then a fr
 Years later, I write for apps, not Muppets. But a product is a step away from human too, and the same rules hold: short, clear, kind, and said again when it matters.
 
 That was my first swing, too.
+
+<p class="credit">Jalan Sesama was produced by PT Creative Indigo Production with Sesame Workshop, made possible in part by the American people through the United States Agency for International Development (USAID), and aired on Trans 7 from February 2008. Sesame Street and its characters are trademarks of Sesame Workshop. Clips and stills are from the show's official YouTube channel; the photos are my own.</p>
