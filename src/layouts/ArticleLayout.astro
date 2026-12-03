@@ -189,6 +189,28 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
     .prose :global(.script-page .paren) { padding-left: 7%; }
   }
 
+  /* A table of works (the Jalan Sesama stories): hairlines between rows, no fills; a season heading row
+     starts each group. The story's name is the row heading, with its English title quieter under it.
+     On a phone each row stacks into a short block. */
+  .prose > :global(.table-wrap) { margin-block: 1.6em 2em; }
+  .prose :global(table.stories) { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 24px; }
+  .prose :global(table.stories thead th) { font-size: 14px; line-height: 20px; color: var(--secondary); text-align: left; padding: 0 var(--space-sm) var(--space-xs) 0; border-bottom: 1px solid var(--text); }
+  .prose :global(table.stories th), .prose :global(table.stories td) { font-weight: 400; text-align: left; vertical-align: top; }
+  .prose :global(table.stories tbody th), .prose :global(table.stories tbody td) { padding: var(--space-sm) var(--space-sm) var(--space-sm) 0; border-bottom: 1px solid var(--tertiary); }
+  .prose :global(table.stories tbody th[scope="row"]) { width: 36%; }
+  .prose :global(table.stories .season th) { padding-top: var(--space-md); font-family: var(--font-display); font-size: 20px; line-height: 28px; border-bottom: 1px solid var(--text); }
+  .prose :global(table.stories .gloss) { display: block; font-size: 14px; line-height: 20px; color: var(--secondary); }
+  .prose :global(table.stories td:last-child) { padding-right: 0; white-space: nowrap; text-align: right; }
+  @media (max-width: 40rem) {
+    .prose :global(table.stories thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .prose :global(table.stories tr) { display: block; padding: var(--space-sm) 0; border-bottom: 1px solid var(--tertiary); }
+    .prose :global(table.stories tbody th), .prose :global(table.stories tbody td) { display: block; width: auto; padding: 0; border: 0; text-align: left; }
+    .prose :global(table.stories tbody th[scope="row"]) { width: auto; margin-bottom: 4px; }
+    .prose :global(table.stories td:last-child) { text-align: left; margin-top: 4px; }
+    .prose :global(table.stories .season) { border-bottom: 1px solid var(--text); }
+    .prose :global(table.stories .season th) { padding-top: var(--space-sm); border: 0; }
+  }
+
   /* A credit line under a case study (production companies, partners, trademarks): small and quiet, under a hairline. */
   .prose > :global(.credit) { margin-top: 3em; padding-top: var(--space-sm); border-top: 1px solid var(--tertiary); font-size: 14px; line-height: 20px; color: var(--secondary); }
 

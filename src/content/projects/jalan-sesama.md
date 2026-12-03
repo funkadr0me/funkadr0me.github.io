@@ -108,8 +108,8 @@ And I wrote around each Muppet's limits. Putri is small, with small, almost deco
 </figure>
 
 <figure>
-  <img src="/images/work/jalan-sesama/set-tantan-putri.jpg" alt="Tantan the orangutan and Putri on the Jalan Sesama street set, by a picket fence and a small house" loading="lazy" style="max-width: 480px" />
-  <figcaption>Tantan and Putri on set.</figcaption>
+  <img src="/images/work/jalan-sesama/set-putri-any-muppet.jpg" alt="Putri, a pink Muppet in a yellow dress, on the Jalan Sesama street set beside an Any Muppet with orange hair and a flowered dress" loading="lazy" style="max-width: 480px" />
+  <figcaption>Putri on set with an Any Muppet (we called them AMs): a stand-in Muppet that plays the extras around the main cast.</figcaption>
 </figure>
 
 ## On air, and on disc
@@ -140,38 +140,44 @@ That was my first swing, too.
 
 ## All 25 stories
 
-Season 2
-
-- Ketuk Pintu Dulu (Knock first): Jabrik brings Tantan a treat, and remembers to knock first. [Watch](https://youtu.be/2opbAZSQpcE)
-- Olahraga Pagi Keluarga Pak Bagus (The Bagus family's morning exercise): Putri joins the family's morning workout, counting to four. [Watch](https://youtu.be/OO-3ZnQ1U2g)
-- Belajar Menggosok Gigi (Learning to brush your teeth): Momon doesn't know how to brush his teeth, so Andien shows him in a song. [Watch](https://youtu.be/eZBcipguKt4)
-- Cuaca Oh Cuaca (The weather, oh the weather): a hike up the hill depends on the weather report. [Watch](https://youtu.be/wJqHf-EisHY)
-- Nyanyian Buah (The fruit song): a song-only segment, written with another writer. [Watch](https://youtu.be/zqL0G0X5I88)
-- Band JS Rock! (The JS rock band): the band plays a song about saying sorry, and Putri sings it in different Indonesian languages. [Watch](https://youtu.be/96ROnlkjkno)
-- Kembalikan, Momon! (Give it back, Momon!): Momon borrows Jabrik's toy plane, and Jabrik isn't sure how to ask for it back. [Watch](https://youtu.be/qtyF5Bfsk6c)
-- Kipas-kipas Cari Angin (Fan): on a hot day, Momon builds a super fan powered by a bicycle, and someone has to pedal. [Watch](https://youtu.be/vROqgKycNPE)
-- Tumbuh atau Tidak? (Grow or not?): Momon plants a tennis ball, hoping for a tennis-ball tree. [Watch](https://youtu.be/DFdX-d6Yyvw)
-- Hacimm!: Jabrik's sneeze sends things flying, and Putri reminds Jabrik how to cover a sneeze. [Watch](https://youtu.be/jq-K1cSD4r0)
-- Ayo Tendang! (Come on, kick!): Putri practices soccer to play like the footballer Mutia Datau. [Watch](https://youtu.be/DN9zaCPg5QI)
-- Ssst...: in the reading garden, Momon learns to speak softly. [Watch](https://youtu.be/-2jQchbkyEk)
-- Ayunan Pertama Tantan (Tantan's first swing): Tantan is scared to swing for the first time. [Watch](https://youtu.be/bP6DAzGwEMM)
-- Tantan Potong Rambut (Tantan gets a haircut): Tantan's hair keeps falling over her eyes, but she doesn't want a haircut. [Watch](https://youtu.be/m3FnaXPZjF0)
-- Tantan Berkeliling (Tantan travels!): a song about swinging across Indonesia on a vine. [Watch](https://youtu.be/h8p787LJDDg)
-- 3 Ksatria &amp; 3 Tugas Mulia (Three knights and three noble tasks): after a story, three friends play knights who must do three good deeds. [Watch](https://youtu.be/cjipsmXL4Ho)
-- Konser Hewan (Animal concert): the cow loses her voice just before the animal concert. [Watch](https://youtu.be/q-cB-YhNWME)
-- Hari Pertama Icha Sekolah (Icha's first day of school): Icha is ready for school, except for her hat. [Watch](https://youtu.be/1nxJPb5VPLg)
-
-Season 3
-
-- Oh Burung Berkicaulah (Oh bird, please chirp): Putri's loud radio drowns out the morning birdsong. [Watch](https://youtu.be/JmrBongdw7k)
-- Kamuflase Jabrik (Jabrik's camouflage): on Jabrik's birthday, everyone seems to have forgotten. [Watch](https://youtu.be/IcqGJA3eXVs)
-- Daun dan Ranting (Leaves and branches): Pak Dalang tells Jabrik the tale of a young rhino warrior, whose eager help keeps making things worse, but who never stops trying. [Watch](https://youtu.be/oDMNXLoMUWg)
-- Lari Momon Lari (Run, Momon, run): at the neighborhood games, Momon, last year's sack-race winner, wants to win again. [Watch](https://youtu.be/9DCmj_iMhyY)
-- Petualangan Balon Udara (The hot air balloon adventure): after a story about a hot air balloon, Putri imagines flying one. [Watch](https://youtu.be/R1hJK-roAmo)
-
-Season 4
-
-- Hati Jabrik Untuk Putri (Jabrik's heart for Putri): when Jabrik's balloon pops, Putri gives one of hers, and Jabrik wants to thank her. [Watch](https://youtu.be/983BDQ1Za_g)
-- Memancing Kesabaran (Fishing for patience): Putri goes fishing with Pak Bagus and can't wait for a bite. [Watch](https://youtu.be/VtPDkASgx6o)
+<div class="table-wrap">
+<table class="stories">
+  <thead><tr><th scope="col">Story</th><th scope="col">What happens</th><th scope="col"><span class="sr-only">Episode</span></th></tr></thead>
+  <tbody>
+    <tr class="season"><th colspan="3" scope="rowgroup">Season 2</th></tr>
+    <tr><th scope="row"><span lang="id">Ketuk Pintu Dulu</span><span class="gloss">Knock first</span></th><td>Jabrik brings Tantan a treat, and remembers to knock first.</td><td><a href="https://youtu.be/2opbAZSQpcE" aria-label="Watch Ketuk Pintu Dulu">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Olahraga Pagi Keluarga Pak Bagus</span><span class="gloss">The Bagus family's morning exercise</span></th><td>Putri joins the family's morning workout, counting to four.</td><td><a href="https://youtu.be/OO-3ZnQ1U2g" aria-label="Watch Olahraga Pagi Keluarga Pak Bagus">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Belajar Menggosok Gigi</span><span class="gloss">Learning to brush your teeth</span></th><td>Momon doesn't know how to brush his teeth, so Andien shows him in a song.</td><td><a href="https://youtu.be/eZBcipguKt4" aria-label="Watch Belajar Menggosok Gigi">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Cuaca Oh Cuaca</span><span class="gloss">The weather, oh the weather</span></th><td>A hike up the hill depends on the weather report.</td><td><a href="https://youtu.be/wJqHf-EisHY" aria-label="Watch Cuaca Oh Cuaca">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Nyanyian Buah</span><span class="gloss">The fruit song</span></th><td>A song-only segment, written with another writer.</td><td><a href="https://youtu.be/zqL0G0X5I88" aria-label="Watch Nyanyian Buah">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Band JS Rock!</span><span class="gloss">The JS rock band</span></th><td>The band plays a song about saying sorry, and Putri sings it in different Indonesian languages.</td><td><a href="https://youtu.be/96ROnlkjkno" aria-label="Watch Band JS Rock!">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Kembalikan, Momon!</span><span class="gloss">Give it back, Momon!</span></th><td>Momon borrows Jabrik's toy plane, and Jabrik isn't sure how to ask for it back.</td><td><a href="https://youtu.be/qtyF5Bfsk6c" aria-label="Watch Kembalikan, Momon!">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Kipas-kipas Cari Angin</span><span class="gloss">Fan</span></th><td>On a hot day, Momon builds a super fan powered by a bicycle, and someone has to pedal.</td><td><a href="https://youtu.be/vROqgKycNPE" aria-label="Watch Kipas-kipas Cari Angin">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Tumbuh atau Tidak?</span><span class="gloss">Grow or not?</span></th><td>Momon plants a tennis ball, hoping for a tennis-ball tree.</td><td><a href="https://youtu.be/DFdX-d6Yyvw" aria-label="Watch Tumbuh atau Tidak?">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Hacimm!</span></th><td>Jabrik's sneeze sends things flying, and Putri reminds Jabrik how to cover a sneeze.</td><td><a href="https://youtu.be/jq-K1cSD4r0" aria-label="Watch Hacimm!">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Ayo Tendang!</span><span class="gloss">Come on, kick!</span></th><td>Putri practices soccer to play like the footballer Mutia Datau.</td><td><a href="https://youtu.be/DN9zaCPg5QI" aria-label="Watch Ayo Tendang!">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Ssst...</span></th><td>In the reading garden, Momon learns to speak softly.</td><td><a href="https://youtu.be/-2jQchbkyEk" aria-label="Watch Ssst...">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Ayunan Pertama Tantan</span><span class="gloss">Tantan's first swing</span></th><td>Tantan is scared to swing for the first time.</td><td><a href="https://youtu.be/bP6DAzGwEMM" aria-label="Watch Ayunan Pertama Tantan">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Tantan Potong Rambut</span><span class="gloss">Tantan gets a haircut</span></th><td>Tantan's hair keeps falling over her eyes, but she doesn't want a haircut.</td><td><a href="https://youtu.be/m3FnaXPZjF0" aria-label="Watch Tantan Potong Rambut">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Tantan Berkeliling</span><span class="gloss">Tantan travels!</span></th><td>A song about swinging across Indonesia on a vine.</td><td><a href="https://youtu.be/h8p787LJDDg" aria-label="Watch Tantan Berkeliling">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">3 Ksatria &amp; 3 Tugas Mulia</span><span class="gloss">Three knights and three noble tasks</span></th><td>After a story, three friends play knights who must do three good deeds.</td><td><a href="https://youtu.be/cjipsmXL4Ho" aria-label="Watch 3 Ksatria &amp; 3 Tugas Mulia">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Konser Hewan</span><span class="gloss">Animal concert</span></th><td>The cow loses her voice just before the animal concert.</td><td><a href="https://youtu.be/q-cB-YhNWME" aria-label="Watch Konser Hewan">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Hari Pertama Icha Sekolah</span><span class="gloss">Icha's first day of school</span></th><td>Icha is ready for school, except for her hat.</td><td><a href="https://youtu.be/1nxJPb5VPLg" aria-label="Watch Hari Pertama Icha Sekolah">Watch</a></td></tr>
+  </tbody>
+  <tbody>
+    <tr class="season"><th colspan="3" scope="rowgroup">Season 3</th></tr>
+    <tr><th scope="row"><span lang="id">Oh Burung Berkicaulah</span><span class="gloss">Oh bird, please chirp</span></th><td>Putri's loud radio drowns out the morning birdsong.</td><td><a href="https://youtu.be/JmrBongdw7k" aria-label="Watch Oh Burung Berkicaulah">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Kamuflase Jabrik</span><span class="gloss">Jabrik's camouflage</span></th><td>On Jabrik's birthday, everyone seems to have forgotten.</td><td><a href="https://youtu.be/IcqGJA3eXVs" aria-label="Watch Kamuflase Jabrik">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Daun dan Ranting</span><span class="gloss">Leaves and branches</span></th><td>Pak Dalang tells Jabrik the tale of a young rhino warrior, whose eager help keeps making things worse, but who never stops trying.</td><td><a href="https://youtu.be/oDMNXLoMUWg" aria-label="Watch Daun dan Ranting">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Lari Momon Lari</span><span class="gloss">Run, Momon, run</span></th><td>At the neighborhood games, Momon, last year's sack-race winner, wants to win again.</td><td><a href="https://youtu.be/9DCmj_iMhyY" aria-label="Watch Lari Momon Lari">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Petualangan Balon Udara</span><span class="gloss">The hot air balloon adventure</span></th><td>After a story about a hot air balloon, Putri imagines flying one.</td><td><a href="https://youtu.be/R1hJK-roAmo" aria-label="Watch Petualangan Balon Udara">Watch</a></td></tr>
+  </tbody>
+  <tbody>
+    <tr class="season"><th colspan="3" scope="rowgroup">Season 4</th></tr>
+    <tr><th scope="row"><span lang="id">Hati Jabrik Untuk Putri</span><span class="gloss">Jabrik's heart for Putri</span></th><td>When Jabrik's balloon pops, Putri gives one of hers, and Jabrik wants to thank her.</td><td><a href="https://youtu.be/983BDQ1Za_g" aria-label="Watch Hati Jabrik Untuk Putri">Watch</a></td></tr>
+    <tr><th scope="row"><span lang="id">Memancing Kesabaran</span><span class="gloss">Fishing for patience</span></th><td>Putri goes fishing with Pak Bagus and can't wait for a bite.</td><td><a href="https://youtu.be/VtPDkASgx6o" aria-label="Watch Memancing Kesabaran">Watch</a></td></tr>
+  </tbody>
+</table>
+</div>
 
 <p class="credit">Jalan Sesama was produced by PT Creative Indigo Production with Sesame Workshop, made possible in part by the American people through the United States Agency for International Development (USAID), and aired on Trans 7 from February 2008. Sesame Street and its characters are trademarks of Sesame Workshop. Clips and stills are from the show's official YouTube channel; the photos are my own.</p>
