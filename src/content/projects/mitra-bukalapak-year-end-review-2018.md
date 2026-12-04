@@ -67,7 +67,7 @@ Numbers we couldn't pull reliably, or that had nothing to say, stayed out.
 
 ## Pendekar, Jawara, Lentera
 
-Every recap ended with a title. I borrowed the big words of government honors and formal salutations, and handed them to warungs. There were five or six. A Mitra who sold plane, train and bus tickets became a Pendekar Mata Angin (Warrior of the Compass). The one with the most bill payments became a Jawara Beresin Tagihan (Bill-Settling Champion). My favorite went to the Mitras whose electricity tokens topped everything else: Lentera Warga, the neighborhood's lantern.
+Every recap ended with a title. I borrowed the big, boastful words of silat stories (Indonesia's martial-arts tales) and royal decrees, and handed them to warungs. There were five or six. A Mitra who sold plane, train and bus tickets became a Pendekar Mata Angin (Warrior of the Compass). The one with the most bill payments became a Jawara Beresin Tagihan (Bill-Settling Champion). My favorite went to the Mitras whose electricity tokens topped everything else: Lentera Warga, the neighborhood's lantern.
 
 <figure>
   <img src="/images/work/mitra-year-end-review-2018/award.jpg" alt="A shareable award card: Pendekar Mata Angin, with an illustrated shopkeeper holding travel tickets" loading="lazy" style="max-width: 480px" />
