@@ -44,7 +44,8 @@ const parts = (value: string) => value.split(' · ');
         <span class="flip-rest" aria-hidden="true" style="--i: 1">{settings.headlineTail}</span>
       </h1>
       <p class="intro" data-intro style="--intro-delay: 0.75s">
-        {settings.intro}
+        {/* A non-breaking space after "I", so no line ends on it (iPhone Safari broke "I / lead"). */}
+        {settings.intro.replace(/\bI /g, 'I ')}
       </p>
       <!-- WCAG 2.2.2: the loops run past five seconds, so a visible pause control stays, as an icon with a text name; it sits with the headline it holds. -->
       <button class="loop-toggle" type="button" data-loop-toggle aria-label="Pause motion" title="Pause motion" hidden>
