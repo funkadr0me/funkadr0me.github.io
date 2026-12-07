@@ -22,6 +22,8 @@ tags:
 link: https://medium.com/bukalapakproductdesign/how-writing-for-a-kids-tv-program-made-me-more-empathetic-5d65045fb303
 linkLabel: Read what the Muppets taught me
 image: /images/work/jalan-sesama/set-writers-group.jpg
+thumb: /images/work/jalan-sesama/thumb.jpg
+thumbAlt: An ink-and-wash drawing of the Jalan Sesama writers on set, gathered around Momon, an orange Muppet, and a guest star in a pink costume
 imageAlt: The Jalan Sesama writers on set with Momon, an orange Muppet, and guest star Cinta Laura in a pink costume
 ---
 
