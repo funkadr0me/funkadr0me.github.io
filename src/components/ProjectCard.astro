@@ -25,7 +25,8 @@ const summary = shown(project.summary);
 const cardLine = shown(project.cardSummary) || summary;
 const Title = level === 2 ? 'h2' : 'h3';
 // A card's picture comes in smaller copies; a row's still is small already and only needs its size stated.
-const picture = project.thumb && !compact ? await responsive(project.thumb, CARD_WIDTHS) : undefined;
+// A strip has no picture at any width, so none is loaded.
+const picture = project.thumb && !compact && !strip ? await responsive(project.thumb, CARD_WIDTHS) : undefined;
 const still = project.thumb && compact ? await pictureSize(project.thumb) : undefined;
 // How wide a card is drawn (home.css, the work grid): one, two, three, then five across.
 const cardSizes = '(max-width: 40rem) calc(100vw - 32px), (max-width: 72rem) 50vw, (max-width: 80rem) 31vw, 237px';
@@ -98,10 +99,10 @@ const cardSizes = '(max-width: 40rem) calc(100vw - 32px), (max-width: 72rem) 50v
   }
   .card .links { margin-top: auto; padding-top: var(--space-xs); }
 
-  /* Strip: the archive under a full row of case cards. It stands for a whole page of work, so it takes
-     another shape: words only (name, summary and link in one line across the grid). Its picture
-     would have to be thumbnail-small to keep Work within one 1440 x 900 screen, so it is left out
-     here; on a phone the archive is a card like the rest, picture and all. */
+  /* Strip: the archive and Jalan Sesama under a full row of case cards. They take another shape from the
+     cases: words only, at every width (name, summary and link in one line across the grid; stacked on a
+     phone, with no picture, so they read as the same entries there; owner's call, December 7, 2026). */
+  .strip .title { font-size: var(--text-role-s); }
   @media (min-width: 40rem) {
     .card.strip {
       grid-column: 1 / -1;
@@ -111,9 +112,8 @@ const cardSizes = '(max-width: 40rem) calc(100vw - 32px), (max-width: 72rem) 50v
       row-gap: 4px;
       align-items: center;
     }
-    .strip .media { display: none; }
     .strip .client { grid-column: 1; margin: 0; }
-    .strip .title { grid-column: 1; font-size: var(--text-role-s); }
+    .strip .title { grid-column: 1; }
     .strip .summary { grid-column: 2; grid-row: 1 / 3; max-width: 52ch; }
     .strip .links { grid-column: 3; grid-row: 1 / 3; margin: 0; padding: 0; }
   }
