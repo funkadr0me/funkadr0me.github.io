@@ -1,8 +1,8 @@
 ---
-title: Advertising & scriptwriting
+title: Advertising
 client: Archive
-summary: 'Ten years of making people stop and look: TV, radio, print and digital campaigns, plus scripts and songs for Sesame Street in Indonesia.'
-cardSummary: "Ten years of ads, scripts and songs. Muppets included."
+summary: 'Ten years of making people stop and look: TV, radio, print and digital campaigns.'
+cardSummary: "Ten years of ads on TV, radio, print and screens."
 order: 6
 tone: ink
 blockText: 2008–2018
@@ -12,8 +12,6 @@ tags:
 - label: Traditional advertising
   tone: ink
 - label: Digital advertising
-  tone: ink
-- label: Scriptwriting
   tone: ink
 link: /work/advertising-and-scriptwriting/
 linkLabel: Browse the advertising archive

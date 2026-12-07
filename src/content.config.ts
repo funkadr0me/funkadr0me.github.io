@@ -43,7 +43,7 @@ const projects = defineCollection({
     cardLabel: optionalText,                // the home card's link text when there's a case study (else "Case study")
     secondLink: optionalText,               // an optional extra link on the row, e.g. an article about the work
     secondLinkLabel: optionalText,
-    era: z.preprocess(blank, z.enum(['now', 'earlier']).catch('now').default('now')), // 'earlier' = on the advertising & scriptwriting page
+    era: z.preprocess(blank, z.enum(['now', 'earlier']).catch('now').default('now')), // 'earlier' = on the advertising page
     strip: flag,                            // home page: a slim strip under the case cards once their row is full (the archive)
     draft: flag,                            // hide from the site
   }),
