@@ -33,17 +33,14 @@ const links = [
     </div>
     <div class="links">
       {links.map((link) => (
-        <>
-          {link.action && <span class="divider" aria-hidden="true" />}
-          <a
-            class:list={['item', { action: link.action }]}
-            href={link.href}
-            aria-current={link.href === current ? 'page' : undefined}
-            data-section={link.href.split('#')[1]}
-          >
-            {link.label}
-          </a>
-        </>
+        <a
+          class:list={['item', { action: link.action }]}
+          href={link.href}
+          aria-current={link.href === current ? 'page' : undefined}
+          data-section={link.href.split('#')[1]}
+        >
+          {link.label}
+        </a>
       ))}
     </div>
   </nav>
@@ -131,12 +128,13 @@ const links = [
   }
   .item:hover { border-bottom-color: var(--tertiary); color: var(--text); }
   .item:not(.action)[aria-current] { color: var(--text); border-bottom-color: var(--claret); }
-  /* The resume is a page of its own: set apart by a hairline, outlined, and filled while you are on it. */
-  .divider { width: 1px; height: 24px; margin-inline: var(--space-xs); background: var(--tertiary); }
+  /* The resume is a page of its own: outlined, and filled while you are on it. Its margin keeps it as far from
+     "Contact" as the plain links are from each other. */
   .item.action {
     display: inline-flex;
     align-items: center;
     min-height: 48px; /* as tall as the page's buttons */
+    margin-inline-start: var(--space-sm);
     padding: 0 var(--space-gutter);
     border: 1px solid var(--primary);
     border-radius: var(--radius-sm);
@@ -146,17 +144,15 @@ const links = [
     .id .role, .id .sep { display: none; } /* the name and the links are enough of a bar on a phone */
     .links { margin-inline: calc(-1 * var(--space-xs)); gap: 0; }
     .item { padding-inline: var(--space-xs); }
-    .divider { margin-inline: 4px; }
-    .item.action { padding-inline: var(--space-sm); }
+    .item.action { margin-inline-start: var(--space-xs); padding-inline: var(--space-sm); }
   }
-  /* The narrowest phones: tighter sides, so the four links and the divider stay on one row down to 320px. */
+  /* The narrowest phones: tighter sides, so the four links stay on one row down to 320px. */
   @media (max-width: 23rem) {
     .links { margin-inline: -4px; }
     .item { padding-inline: 4px; }
-    .item.action { padding-inline: 12px; }
+    .item.action { margin-inline-start: 4px; padding-inline: 12px; }
   }
   @media (max-width: 20.5rem) {
-    .divider { margin-inline: 0; }
     .item.action { padding-inline: var(--space-xs); }
   }
 </style>
