@@ -40,7 +40,7 @@ For almost a decade, promising badminton players had been blooming at the Milo S
 
 <figure style="max-width: 600px">
   <img src="/images/work/milo/winning-path.jpg" alt="A young badminton player cheers with a fist raised, holding up a gold medal" loading="lazy" />
-  <figcaption><a href="https://www.youtube.com/watch?v=A3OXKRyCAzw">Watch Winning Path</a></figcaption>
+  <figcaption><a href="https://www.youtube.com/watch?v=s0c2m1rsGRg">Watch Winning Path</a></figcaption>
 </figure>
 
 ## You finish the story
