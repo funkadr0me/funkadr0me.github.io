@@ -23,6 +23,7 @@ Node 22.23.4 or newer is required (Astro 7; `engines` in `package.json`, and `.n
 - The domain, bought at Hostinger in November 2026, is set in the repository's Settings → Pages; DNS and email forwarding are at Cloudflare (records in README). No `public/CNAME`: GitHub ignores it for a workflow deploy.
 - **Pages CMS commits straight to `main`.** Always `git pull` before editing locally.
 - Safeguards (December 9, 2026): Dependabot alerts are on and `.github/dependabot.yml` opens weekly (Monday, Jakarta time) pull requests for npm and the workflow actions, never merged automatically; a ruleset on `main` blocks force pushes and deletion only, so normal pushes and Pages CMS commits still go straight in; secret scanning and push protection are on. Astro is 7.4.14 and sharp 0.35.6 (a patch update changed no built file); the deploy builds with Node 24, local work uses 22.23.
+- Updates (owner's call, December 9, 2026): don't go looking for patch updates. 7.4.14 and 0.35.6 held only bug fixes for features this site doesn't use and changed no built file. Act on a Dependabot pull request only when it carries a security fix or a major version, and ask before merging it, because a merge deploys the site. Check the built files before and after (the two builds should match apart from Astro's version label).
 
 ## Content (Pages CMS)
 
