@@ -13,7 +13,7 @@ outcome: HSBC Advance sign-ups at 135% of plan
 image: /images/work/hsbc-startsekarang/cover.jpg
 imageAlt: 'The #StartSekarang microsite in a browser: Apapun mimpimu, HSBC bisa wujudkan, over a button to send your wish'
 tags:
-- label: Concept and scripts
+- label: Digital campaign
   tone: ink
 - label: J. Walter Thompson Jakarta
   tone: ink
