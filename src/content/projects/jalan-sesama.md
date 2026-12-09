@@ -129,6 +129,8 @@ From Season 2 to Season 4, 25 of my stories went on air on Trans 7. I also wrote
 
 On the show's YouTube channel, my stories have been watched more than 24 million times (as of December 2026).
 
+The show also outlived its first run. In April 2020, when Covid-19 closed schools, Indonesia's Ministry of Education brought Jalan Sesama back on TVRI, the public broadcaster, as part of its Belajar dari Rumah (Learning from home) program. From April 13, it aired at 8 a.m. for preschoolers who couldn't learn online (<a href="https://www.lines.id/news/l-5305/ketinggalan-tayangan-anak-paud-jalan-sesama-di-tvri-ini-dia-rangkumannya/" target="_blank" rel="noopener">Lines.id, April 13, 2020<span class="sr-only"> (opens in a new tab)</span></a>).
+
 ## Yes, I can swing
 
 In "Tantan's first swing," Tantan is too scared to let go of the vine. Then a friend reminds Tantan that every orangutan can swing, as long as it believes it can. One, two, three.
@@ -184,4 +186,4 @@ That was my first swing, too.
 </table>
 </div>
 
-<p class="credit">Jalan Sesama was produced by PT Creative Indigo Production with Sesame Workshop, made possible in part by the American people through the United States Agency for International Development (USAID), and aired on Trans 7 from February 2008. Sesame Street and its characters are trademarks of Sesame Workshop. Clips and stills are from the show's official YouTube channel; the photos are my own.</p>
+<p class="credit">Jalan Sesama was produced by PT Creative Indigo Production with Sesame Workshop, made possible in part by the American people through the United States Agency for International Development (USAID), aired on Trans 7 from February 2008, and returned on TVRI in April 2020 for the Ministry of Education's Belajar dari Rumah program. Sesame Street and its characters are trademarks of Sesame Workshop. Clips and stills are from the show's official YouTube channel; the photos are my own.</p>
