@@ -37,7 +37,7 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
     </div>
     {externalLink && (
       <p class="external">
-        <a class="u-draw" href={externalLink}>{externalLabel ?? 'View the original'} ↗</a>
+        <a class="u-draw" href={externalLink} target="_blank" rel="noopener">{externalLabel ?? 'View the original'} ↗<span class="sr-only"> (opens in a new tab)</span></a>
       </p>
     )}
   </article>
