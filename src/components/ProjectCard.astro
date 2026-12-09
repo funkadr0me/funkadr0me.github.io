@@ -103,25 +103,32 @@ const cardSizes = wide
   .card .links { margin-top: auto; padding-top: var(--space-xs); }
 
   /* Wide: the earlier work's two cards, one row each on the screen after the case cards (home.css `.earlier-cards`): the
-     whole picture (4:3, frame and all) on the left, the words beside it with the full summary, so the pair reads as
-     part of the work, not as leftovers. Sized so both rows fit one
-     1440 x 900 screen. A phone stacks it like a case card. */
+     whole picture (4:3, frame and all) beside the words with the full summary, so the pair reads as part of the work,
+     not as leftovers. The picture is on the left, then on the right in the second row, so the screen is not weighted
+     to one side; the words sit centred against it. Sized so both rows fit one 1440 x 900 screen. A phone stacks it
+     like a case card. */
   .wide .summary { max-width: 52ch; }
   @media (min-width: 40rem) {
     .card.wide {
       display: grid;
       grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
-      grid-template-rows: auto auto auto 1fr;
+      grid-template-rows: 1fr auto auto auto auto 1fr; /* the words centred against the picture */
       column-gap: var(--gap-columns);
       row-gap: var(--space-sm);
     }
     .wide .media { grid-column: 1; grid-row: 1 / -1; margin: 0; }
     .wide .client, .wide .title, .wide .summary, .wide .links { grid-column: 2; }
-    .wide .client { margin: 0; }
-    .wide .links { align-self: end; }
+    .wide .client { grid-row: 2; margin: 0; }
+    .wide .title { grid-row: 3; }
+    .wide .summary { grid-row: 4; max-width: 46ch; font-size: var(--text-lead); line-height: 1.5; }
+    .card.wide .links { grid-row: 5; margin: 0; }
+    .card.wide:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); }
+    .wide:nth-of-type(even) .media { grid-column: 2; }
+    .wide:nth-of-type(even) :is(.client, .title, .summary, .links) { grid-column: 1; }
   }
   @media (min-width: 40rem) and (max-width: 60rem) {
     .card.wide { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+    .card.wide:nth-of-type(even) { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
   }
 
   /* Row: the earlier work on the advertising page. */
