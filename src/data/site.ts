@@ -32,7 +32,7 @@ export interface Project {
   blockText?: string;
   tags: { label: string; tone: TagTone }[];
   era: 'now' | 'earlier';   // 'earlier' work is listed on /work/advertising-and-scriptwriting/, not the home page
-  strip: boolean;           // the archive: a strip under the case cards once their row is full
+  strip: boolean;           // earlier work: a row on its own screen after the case cards
 }
 
 export interface Settings {

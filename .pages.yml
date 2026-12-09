@@ -170,7 +170,7 @@ content:
             - { name: now, label: Home page }
             - { name: earlier, label: Advertising page }
       - name: strip
-        label: On the home page, a slim strip under the case cards (the archive, the Jalan Sesama case; two share the row)
+        label: On the home page, a row on the earlier-work screen after the case cards (the advertising archive, the Jalan Sesama case)
         type: boolean
       - name: draft
         label: Hide from the site

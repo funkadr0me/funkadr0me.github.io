@@ -13,11 +13,10 @@ const portrait = settings.portrait ? await responsive(settings.portrait, PORTRAI
 // Earlier work lives on its own page (/work/advertising-and-scriptwriting/), reached from the archive row.
 const current = projects.filter((project) => project.era === 'now');
 // The case cards share one row on a wide screen: four across, five once there are five. A `strip` project (the
-// advertising archive, the Jalan Sesama case) is a card in that row while the row has room; once the cases fill it,
-// the strips share one slim row under them, side by side.
+// advertising archive, the Jalan Sesama case) is earlier work: it gets its own screen after Work, two wide cards
+// with pictures, so it reads as a chapter of its own, not as a footnote under the cases (December 9, 2026).
 const cases = current.filter((project) => !project.strip);
-const strips = current.filter((project) => project.strip);
-const stripped = cases.length >= 4;
+const earlier = current.filter((project) => project.strip);
 const writing = await getWriting();
 const writingSection = writing.length >= WRITING_SECTION_MIN; // otherwise the pieces get a line in the About band
 
@@ -59,16 +58,22 @@ const parts = (value: string) => value.split(' · ');
   <!-- Work -->
   <section class="container section" id="work">
     <SectionHeader title="Words at work">Product writing since 2018, ads before that</SectionHeader>
-    <div class:list={['index cards', { five: stripped && cases.length >= 5 }]}>
+    <div class:list={['index cards', { five: cases.length >= 5 }]}>
       {cases.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} />)}
-      {stripped ? (
-        <div class:list={['strips', { pair: strips.length > 1 }]}>
-          {strips.map((project, i) => <ProjectCard project={project} index={cases.length + i} strip />)}
-        </div>
-      ) : strips.map((project, i) => <ProjectCard project={project} index={cases.length + i} />)}
     </div>
-    <ScrollCue href="#about" label="Next: About" />
+    <ScrollCue href={earlier.length ? '#earlier' : '#about'} label={earlier.length ? 'Next: Earlier work' : 'Next: About'} />
   </section>
+
+  <!-- Earlier work: ads and children's TV, before product writing. More of Words at work on a screen of its own,
+       with no heading of its own; the nav keeps Work marked. -->
+  {earlier.length > 0 && (
+    <section class="container section top" id="earlier" data-nav-part="work">
+      <div class="index earlier-cards">
+        {earlier.map((project, i) => <ProjectCard project={project} index={i} wide />)}
+      </div>
+      <ScrollCue href="#about" label="Next: About" />
+    </section>
+  )}
 
   <!-- About band -->
   <section class="about" id="about" data-wipe>
