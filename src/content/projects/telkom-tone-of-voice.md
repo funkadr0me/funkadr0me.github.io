@@ -56,7 +56,7 @@ Then each person puts a dot on NN/g's four dimensions of tone: formal or casual,
 
 After the workshop, a writer from the hub turns the votes into four named principles, with old copy and new side by side.
 
-Each product had its own writer from the hub, often a junior one, and I oversaw them all (on MyCarrier, I also co-wrote the recommendation). [Farida Wiryandani](https://www.linkedin.com/in/faridawiryandani) and [Irfan Hilmy](https://www.linkedin.com/in/mirfanhy) helped set up the process, though their products aren't shown here.
+Each product had its own writer from the hub, often a junior one, and I oversaw them all (on MyCarrier and Netmonk, I also co-wrote the recommendations). [Farida Wiryandani](https://www.linkedin.com/in/faridawiryandani) and [Irfan Hilmy](https://www.linkedin.com/in/mirfanhy) helped set up the process, though their products aren't shown here.
 
 ## Three products, three voices
 
