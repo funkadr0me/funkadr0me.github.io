@@ -184,6 +184,15 @@ html.motion:has(.hero) { scroll-snap-type: y proximity; }
 /* Earlier work (ads and children's TV): its own screen after Work, two wide cards one above the other
    (ProjectCard `wide`: picture beside the words). */
 .earlier-cards { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: var(--space-md); }
+/* The five tiles are only 237px wide (the page width split five ways), so on a screen tall enough to leave room under
+   them (1440 x 900 left about 180px; a 768px laptop leaves 52px, so it keeps the smaller type) the summary steps up
+   to body size and the tile takes more air. Client line and title stay on the scale (14px, and 28px like the
+   earlier-work titles), and the pictures stay whole at 4:3. December 9, 2026. */
+@media (min-width: 80.0625rem) and (min-height: 53rem) {
+  .index.cards.five .card { gap: 24px; padding-top: var(--space-gutter); }
+  .index.cards.five .card .media { margin-bottom: var(--space-sm); }
+  .index.cards.five .card .summary { font-size: 16px; line-height: 24px; }
+}
 @media (max-width: 80rem) {
   .index.cards.five { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: var(--space-md); }
 }
