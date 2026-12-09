@@ -129,7 +129,7 @@ From Season 2 to Season 4, 25 of my stories went on air on Trans 7. I also wrote
 
 On the show's YouTube channel, my stories have been watched more than 24 million times (as of December 2026).
 
-The show also outlived its first run. Kompas TV reran it from September 2011 (<a href="https://id.wikipedia.org/wiki/Jalan_Sesama" target="_blank" rel="noopener">Wikipedia<span class="sr-only"> (opens in a new tab)</span></a>). Then, in April 2020, when Covid-19 closed schools, Indonesia's Ministry of Education brought Jalan Sesama back on TVRI, the public broadcaster, as part of its Belajar dari Rumah (Learning from home) program. From April 13, it aired at 8 a.m. for preschoolers who couldn't learn online (<a href="https://www.lines.id/news/l-5305/ketinggalan-tayangan-anak-paud-jalan-sesama-di-tvri-ini-dia-rangkumannya/" target="_blank" rel="noopener">Lines.id, April 13, 2020<span class="sr-only"> (opens in a new tab)</span></a>).
+The show also outlived its first run. Kompas TV reran it from September 2011. Then, in April 2020, when Covid-19 closed schools, Indonesia's Ministry of Education brought Jalan Sesama back on TVRI, the public broadcaster, as part of its Belajar dari Rumah (Learning from home) program. From April 13, it aired at 8 a.m. for preschoolers who couldn't learn online.
 
 ## Yes, I can swing
 
