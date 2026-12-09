@@ -17,11 +17,9 @@ const personId = ids(Astro.site!).person;
 <ArticleLayout
   title="Advertising"
   kicker="2008 to 2018"
-  description="Before UX writing, I spent ten years making people stop and look, in thirty seconds or a single page. Here are five of my favorites."
+  description="Before UX writing, I spent ten years making people stop and look, in thirty seconds or a single page. Here are nine of my favorites."
   backHref="/#work"
-  backLabel="All work"
-  externalLink="https://theworkssofar.tumblr.com/"
-  externalLabel="More in the full archive"
+  backLabel="Advertising"
   image={card?.thumb}
   imageAlt={card?.thumbAlt}
   schema={{
@@ -32,7 +30,4 @@ const personId = ids(Astro.site!).person;
   <div slot="media" class="index">
     {pieces.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} compact level={2} />)}
   </div>
-  <!-- Jalan Sesama left this page for a case study of its own (December 2026); this line keeps links shared
-       to the old "Advertising & scriptwriting" page leading to the scripts. -->
-  <p>My scriptwriting for Sesame Street in Indonesia now has its own page: <a href="/work/jalan-sesama/">Writing for Muppets</a>.</p>
 </ArticleLayout>

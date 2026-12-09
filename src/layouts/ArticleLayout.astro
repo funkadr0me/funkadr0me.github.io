@@ -241,6 +241,12 @@ const pageSchema: PageSchema = { ...schema, extra: { ...(schema.type === 'Articl
   .prose :global(.clip-toggle[data-held] .icon-play) { display: block; }
   .prose :global(.clip-toggle:hover) { color: var(--claret); border-color: var(--claret); }
 
+  /* A radio spot: its name over the browser's own audio player. */
+  .prose :global(figure.spot audio) { display: block; width: 100%; }
+
+  /* A film with sound, played by the visitor with the browser's own controls. */
+  .prose :global(figure.film video) { display: block; width: 100%; height: auto; border-radius: var(--radius-md); background: var(--tertiary); }
+
   /* Cards of set type, for frameworks shown in a case study (principles, tones). Flat: a hairline
      border, no fill, no shadow. The names are in the display face, the rest in the body face. */
   .prose :global(.card) {

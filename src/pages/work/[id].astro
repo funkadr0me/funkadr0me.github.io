@@ -15,6 +15,10 @@ const { entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
 const coverSize = data.image ? await pictureSize(data.image) : undefined;
+// Earlier work goes back to the advertising page it is listed on, not the home page.
+const back = data.era === 'earlier'
+  ? { href: '/work/advertising-and-scriptwriting/', label: 'Advertising' }
+  : { href: '/#work', label: 'All work' };
 // The facts under the title: role first, then when, with whom and what came of it. Blank ones are left out.
 const facts = [
   ['Role', data.role],
@@ -28,8 +32,8 @@ const facts = [
   title={data.title}
   kicker={data.client}
   description={data.summary}
-  backHref="/#work"
-  backLabel="All work"
+  backHref={back.href}
+  backLabel={back.label}
   externalLink={data.link}
   externalLabel={data.linkLabel ?? 'See it live'}
   image={data.thumb ?? data.image}
