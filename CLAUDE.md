@@ -22,6 +22,7 @@ Node 22.23.4 or newer is required (Astro 7). In zsh, don't paste commands with t
 - `site` in `astro.config.mjs` is `https://purnadyka.com`; no `base` (served from root).
 - The domain, bought at Hostinger in November 2026, is set in the repository's Settings → Pages; DNS and email forwarding are at Cloudflare (records in README). No `public/CNAME`: GitHub ignores it for a workflow deploy.
 - **Pages CMS commits straight to `main`.** Always `git pull` before editing locally.
+- Safeguards (December 9, 2026): Dependabot alerts are on and `.github/dependabot.yml` opens weekly (Monday, Jakarta time) pull requests for npm and the workflow actions, never merged automatically; a ruleset on `main` blocks force pushes and deletion only, so normal pushes and Pages CMS commits still go straight in; secret scanning and push protection are on. Astro is 7.4.14 and sharp 0.35.6 (a patch update changed no built file); the deploy builds with Node 24, local work uses 22.23.
 
 ## Content (Pages CMS)
 

@@ -11,7 +11,7 @@
     "resume:pdf": "astro build && node scripts/resume-pdf.mjs"
   },
   "dependencies": {
-    "astro": "^7.4.2",
-    "sharp": "^0.35.5"
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6"
   }
 }
