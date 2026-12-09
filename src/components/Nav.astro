@@ -61,9 +61,13 @@ const links = [
   // next is snapped under the header) does not. The hero and the About band have no link, so they leave all plain.
   if (location.pathname === '/' && siteHeader) {
     const links = [...document.querySelectorAll<HTMLAnchorElement>('.site-header [data-section]')];
-    const sections = links
-      .map((link) => document.getElementById(link.dataset.section ?? ''))
-      .filter((section): section is HTMLElement => section !== null);
+    // A section without a link of its own names the link it belongs to (`data-nav-part="work"` on Earlier work).
+    const sections = [
+      ...links.map((link) => document.getElementById(link.dataset.section ?? '')),
+      ...document.querySelectorAll<HTMLElement>('[data-nav-part]'),
+    ]
+      .filter((section): section is HTMLElement => section !== null)
+      .sort((a, b) => (a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)); // page order: the lower one wins
     const mark = (id?: string) =>
       links.forEach((link) => {
         if (link.dataset.section === id) link.setAttribute('aria-current', 'location');
@@ -75,7 +79,7 @@ const links = [
       let current: string | undefined;
       for (const section of sections) {
         const box = section.getBoundingClientRect();
-        if (box.bottom > top && box.top < bottom) current = section.id;
+        if (box.bottom > top && box.top < bottom) current = section.dataset.navPart ?? section.id;
       }
       mark(current);
     };
