@@ -13,7 +13,7 @@ npm run preview
 npm run resume:pdf   # rebuilds the site, then reprints public/Purna-Anantha-Resume.pdf (needs Chrome)
 ```
 
-Node 22.23.4 or newer is required (Astro 7). In zsh, don't paste commands with trailing `# comments` — they're passed as arguments.
+Node 22.23.4 or newer is required (Astro 7; `engines` in `package.json`, and `.nvmrc` holds 22.23.5 for `nvm use`; the deploy builds on Node 24 and the two have produced identical files). In zsh, don't paste commands with trailing `# comments` — they're passed as arguments.
 
 ## Deploy
 
