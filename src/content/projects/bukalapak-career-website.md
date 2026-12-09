@@ -6,8 +6,8 @@ cardSummary: "I wrote the go-to site for anyone who wanted to join."
 cardLabel: Read the careers website case
 order: 3
 tone: oxford
-role: Product Content Strategist Manager (UX writing lead)
-cardRole: UX writing lead
+role: UX writer
+cardRole: UX writer
 timeline: Early 2021, live by April 2021
 team: CEO office oversight; designers, the human capital (HR) team, and brand and marketing
 outcome: A first look at the company's values for people thinking of joining
@@ -31,7 +31,7 @@ The old careers page opened with a big promise. Within each of our millions of t
   <figcaption>The old careers page, as archived in July 2018.</figcaption>
 </figure>
 
-By early 2021, Bukalapak was heading for its IPO and hiring fast: across Indonesia, and for new offices in Australia and Singapore. The careers site was the first thing a candidate would check, and ours still looked like the startup of home offices and shared spaces. The new one had to show a solid tech company. The CEO's office ran the project (some of the notes came from the CEO himself), and I led the words.
+By early 2021, Bukalapak was heading for its IPO and hiring fast: across Indonesia, and for new offices in Australia and Singapore. The careers site was the first thing a candidate would check, and ours still looked like the startup of home offices and shared spaces. The new one had to show a solid tech company. The CEO's office ran the project (some of the notes came from the CEO himself), and I wrote the words.
 
 ## No big words this time
 
