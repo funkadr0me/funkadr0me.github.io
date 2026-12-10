@@ -2,12 +2,12 @@
 // so a picture uploaded through Pages CMS gets its copies without anyone doing anything.
 import type { APIRoute, GetStaticPaths } from 'astro';
 import sharp from 'sharp';
-import { CARD_WIDTHS, PORTRAIT_WIDTHS, copyUrl, copyWidths, pictureSize, publicFile } from '../../data/pictures';
+import { CARD_WIDTHS, PORTRAIT_WIDTHS, copyUrl, copyWidths, inkOf, pictureSize, publicFile } from '../../data/pictures';
 import { getProjects, settings } from '../../data/site';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const wanted = [
-    ...(await getProjects()).filter((project) => project.era === 'now' && project.thumb).map((project) => ({ src: project.thumb!, asked: CARD_WIDTHS })),
+    ...(await getProjects()).filter((project) => project.era === 'now' && project.thumb).flatMap((project) => [project.thumb!, inkOf(project.thumb!)].filter((src) => src !== undefined)).map((src) => ({ src, asked: CARD_WIDTHS })),
     ...(settings.portrait ? [{ src: settings.portrait, asked: PORTRAIT_WIDTHS }] : []),
   ];
   const paths = new Map<string, { params: { file: string }; props: { src: string; width: number } }>();
@@ -23,6 +23,8 @@ export const getStaticPaths: GetStaticPaths = async () => {
 };
 
 export const GET: APIRoute = async ({ props }) => {
-  const copy = await sharp(publicFile(props.src as string)).rotate().resize({ width: props.width as number }).webp({ quality: 80 }).toBuffer();
+  const src = props.src as string;
+  const quality = /-ink\.[a-z0-9]+$/i.test(src) ? 50 : 80; // an ink copy shows for a few seconds, so a lighter file does
+  const copy = await sharp(publicFile(src)).rotate().resize({ width: props.width as number }).webp({ quality }).toBuffer();
   return new Response(new Uint8Array(copy), { headers: { 'content-type': 'image/webp' } });
 };

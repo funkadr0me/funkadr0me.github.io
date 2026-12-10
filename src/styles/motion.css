@@ -221,7 +221,28 @@ html.motion [data-wipe] {
 @media (hover: none) { .flip-hit::after { transform: scaleX(1); background: var(--tertiary); } }
 .flip-measure { position: absolute; visibility: hidden; white-space: pre; pointer-events: none; }
 
-/* 7 · Reduced motion: no movement anywhere --------------------------------- */
+/* 7 · A drawing's color washes in over its ink lines, once ------------------- */
+
+/* Five soft blooms grow, like watercolor on wet paper, until they meet. motion.ts sets data-wash to "on" when
+   the drawing is on screen and loaded, and "done" at the end, which drops the mask. */
+@property --bloom { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+@keyframes wash-in { from { --bloom: 0%; } to { --bloom: 80%; } }
+
+.wash .ink { display: none; } /* under the color, so only fetched when it can show */
+.js.motion .wash .ink { display: block; }
+.js.motion .wash:not([data-wash="done"]) .color {
+  --edge: calc(var(--bloom) + 22%);
+  mask-image:
+    radial-gradient(ellipse 60% 75% at 22% 30%, #000 var(--bloom), transparent var(--edge)),
+    radial-gradient(ellipse 60% 75% at 80% 24%, #000 calc(var(--bloom) * 0.9), transparent calc(var(--edge) * 0.9)),
+    radial-gradient(ellipse 65% 70% at 60% 72%, #000 calc(var(--bloom) * 0.95), transparent calc(var(--edge) * 0.95)),
+    radial-gradient(ellipse 55% 60% at 8% 92%, #000 calc(var(--bloom) * 0.8), transparent calc(var(--edge) * 0.8)),
+    radial-gradient(ellipse 60% 60% at 98% 95%, #000 calc(var(--bloom) * 0.85), transparent calc(var(--edge) * 0.85));
+}
+.js.motion .wash:not([data-wash="on"], [data-wash="done"]) .color { opacity: 0; }
+.js.motion .wash[data-wash="on"] .color { animation: wash-in 3.2s cubic-bezier(0.3, 0, 0.6, 1) both; }
+
+/* 8 · Reduced motion: no movement anywhere --------------------------------- */
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
