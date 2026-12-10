@@ -57,7 +57,7 @@ const parts = (value: string) => value.split(' · ');
 
   <!-- Work -->
   <section class="container section" id="work">
-    <SectionHeader title="Words at work">Product writing since 2018, ads and TV scripts before that</SectionHeader>
+    <SectionHeader title="Words at work">Product writing since 2018, ads and TV scripts before&nbsp;that</SectionHeader>
     <div class:list={['index cards', { five: cases.length >= 5 }]}>
       {cases.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} />)}
     </div>
