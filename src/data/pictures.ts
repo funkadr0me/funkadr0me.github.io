@@ -20,6 +20,12 @@ export const copyWidths = (original: number, asked: number[]) =>
 
 export const copyUrl = (src: string, width: number) => `/resized${src.replace(/\.[a-z0-9]+$/i, '')}-${width}.webp`;
 
+/** The ink-only copy of a drawing, if one sits beside it (thumb.jpg, thumb-ink.jpg): the color washes in over it. */
+export const inkOf = (src: string) => {
+  const ink = src.replace(/(\.[a-z0-9]+)$/i, '-ink$1');
+  return src.startsWith('/') && existsSync(publicFile(ink)) ? ink : undefined;
+};
+
 // The widths each place on the home page asks for.
 export const CARD_WIDTHS = [480, 800, 1100]; // 1100 covers a full-width card on a 3x phone
 export const PORTRAIT_WIDTHS = [400, 600];

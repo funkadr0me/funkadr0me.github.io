@@ -1,7 +1,7 @@
 ---
 import Tag from './Tag.astro';
 import type { Project } from '../data/site';
-import { CARD_WIDTHS, pictureSize, responsive } from '../data/pictures';
+import { CARD_WIDTHS, inkOf, pictureSize, responsive } from '../data/pictures';
 
 // One piece of work. On the home page it is a card in the work grid: picture, who it was for,
 // what it was, where to read it; its tags are left to the case study, to keep the grid light.
@@ -28,11 +28,16 @@ const Title = level === 2 ? 'h2' : 'h3';
 const clientLine = [project.cardRole || project.blockText, wide && project.cardRole ? project.blockText : undefined].filter(Boolean);
 // A card's picture comes in smaller copies; a row's still is small already and only needs its size stated.
 const picture = project.thumb && !compact ? await responsive(project.thumb, CARD_WIDTHS) : undefined;
-const still = project.thumb && compact ? await pictureSize(project.thumb) : undefined;
 // How wide a card is drawn (home.css, the work grid): one, two, three, then five across.
 const cardSizes = wide
   ? '(max-width: 40rem) calc(100vw - 32px), (max-width: 60rem) 40vw, 440px' // the picture column (the whole card on a phone)
   : '(max-width: 40rem) calc(100vw - 32px), (max-width: 72rem) 50vw, (max-width: 80rem) 31vw, 237px';
+// A card's drawing can start as ink lines, with the color washing in once it is on screen (motion.css, section 7).
+const inkSrc = project.thumb && !compact ? inkOf(project.thumb) : undefined;
+const ink = inkSrc ? await responsive(inkSrc, CARD_WIDTHS) : undefined;
+// Asked for at two thirds of its size on a phone: it shows for a few seconds, so a smaller copy does.
+const inkSizes = cardSizes.replace('calc(100vw - 32px)', '62vw');
+const still = project.thumb && compact ? await pictureSize(project.thumb) : undefined;
 ---
 
 {compact ? (
@@ -60,7 +65,13 @@ const cardSizes = wide
   </article>
 ) : (
   <article class:list={['item card', { wide }]} data-reveal style={`--d: ${index * 0.08}s`}>
-    {picture && <img class="media" {...picture} sizes={picture.srcset && cardSizes} alt={project.thumbAlt ?? ''} loading={lead ? 'eager' : 'lazy'} fetchpriority={lead ? 'high' : undefined} />}
+    {picture && ink && (
+      <span class="media wash" data-wash>
+        <img class="ink" width={ink.width} height={ink.height} data-src={ink.src} data-srcset={ink.srcset} sizes={ink.srcset && inkSizes} alt="" aria-hidden="true" />
+        <img class="color" {...picture} sizes={picture.srcset && cardSizes} alt={project.thumbAlt ?? ''} loading={lead ? 'eager' : 'lazy'} fetchpriority={lead ? 'high' : undefined} />
+      </span>
+    )}
+    {picture && !ink && <img class="media" {...picture} sizes={picture.srcset && cardSizes} alt={project.thumbAlt ?? ''} loading={lead ? 'eager' : 'lazy'} fetchpriority={lead ? 'high' : undefined} />}
     <p class="client body-sm muted">{[project.client, ...clientLine].join(' · ')}</p>
     <Title class="title card-title">{project.title}</Title>
     {cardLine && <p class="summary body-sm">{cardLine}</p>}
@@ -89,6 +100,9 @@ const cardSizes = wide
     border-top: 1px solid var(--color-rule);
   }
   .card .media { height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0%; margin-bottom: var(--space-xs); }
+  /* Two copies of one drawing, the color over the ink. */
+  .wash { position: relative; align-self: start; overflow: hidden; }
+  .wash img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; }
   .card .client { margin-bottom: calc(-1 * var(--space-xs)); }
   .card-title {
     font-family: var(--font-display);
