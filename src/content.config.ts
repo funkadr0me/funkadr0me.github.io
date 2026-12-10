@@ -31,6 +31,8 @@ const projects = defineCollection({
     role: optionalText,                     // e.g. "Design lead"; shown at the top of the case study
     cardRole: optionalText,                 // a few words, e.g. "UX writing lead"; shown after the client on the home card
     cardSummary: optionalText,              // one short line for the home card; the summary stands in when empty
+    // The day the page first went on this site (YYYY-MM-DD), for the page's structured data only; not shown. YAML turns an unquoted date into a Date, so take that too.
+    published: z.preprocess((v) => (v instanceof Date ? v.toISOString().slice(0, 10) : v), optionalText),
     timeline: optionalText,                 // facts at the top of the case study, under the role: when it ran
     team: optionalText,                     // who it was made with, by role (no names)
     outcome: optionalText,                  // one line on what came of it; sourced, or left blank

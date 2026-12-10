@@ -17,6 +17,7 @@ tags:
 - label: J. Walter Thompson Jakarta
   tone: ink
 cardLabel: Read the Snickers case
+published: "2026-12-09"
 ---
 
 The Dandees, Danang and Darto, are famous for their friendship, so we had them quarrel live on Prambors radio. "Today, my Twitter got hacked," Darto complained. "And I haven't eaten anything." Danang hadn't either. It went downhill for an hour while listeners rushed to Twitter, until the producer walked in with Snickers Duo, two bars in one pack, and saved the friendship. You're not you when you're hungry.

@@ -124,6 +124,9 @@ content:
       - name: cardSummary
         label: Home card line, one short sentence (the summary is used when empty)
         type: string
+      - name: published
+        label: Day this page first went on the site, YYYY-MM-DD (for search engines; not shown on the page)
+        type: string
       - name: timeline
         label: Timeline, shown under your role (e.g. January to July 2019)
         type: string

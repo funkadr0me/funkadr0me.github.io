@@ -17,6 +17,7 @@ tags:
 - label: J. Walter Thompson Jakarta
   tone: ink
 cardLabel: Read the Molto case
+published: "2026-12-09"
 ---
 
 Indonesians knew Molto from the laundry, and now it had an Eau de Parfum to sell, made from flowers handpicked in France. So we let the scent travel: the microsite scrolls from Paris to the flower fields to the extraction and ends at the bottle. On launch day, a YouTube masthead offered a bottle to the first 100 people who signed up (the rest could find it at Sephora). They were gone in three hours.

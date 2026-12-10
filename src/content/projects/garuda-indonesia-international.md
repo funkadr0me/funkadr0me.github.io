@@ -17,6 +17,7 @@ tags:
 - label: Lowe & Partners Indonesia
   tone: ink
 cardLabel: Read the Garuda case
+published: "2026-11-18"
 ---
 
 Garuda Indonesia was launching several long-haul routes to people who might never have thought of Indonesia's airline for the trip. Why wait until you land? Our idea was that you experience Indonesia in every sense from the moment you board, and our strategy planner gave it the line, "Exceptional in every sense". The films play it out in the cabin, and the prints nudge you to try something new, from a gamelan (above) to a table of Padang food.

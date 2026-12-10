@@ -22,6 +22,7 @@ image: /images/work/bukalapak-tone-and-voice/cover.jpg
 imageAlt: A smiling shopkeeper in front of his Mitra Bukalapak shop, Toko Alif
 thumb: /images/work/bukalapak-tone-and-voice/thumb.jpg
 thumbAlt: An ink-and-wash drawing of a smiling shopkeeper in a white polo shirt outside his red shop, gas canisters and snack racks beside him
+published: "2026-10-22"
 ---
 
 ## Two voices, one brand

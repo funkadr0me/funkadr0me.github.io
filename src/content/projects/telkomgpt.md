@@ -20,6 +20,7 @@ image: /images/work/telkomgpt/cover.jpg
 imageAlt: The TelkomGPT home page, with the greeting Halo! Apa yang dapat kami bantu? above the chat box and four prompt guide cards below
 thumb: /images/work/telkomgpt/thumb.jpg
 thumbAlt: An ink-and-wash drawing of an open-plan office, where two smiling colleagues lean over a low cubicle partition and one points at a chat page on a laptop, while two others sit at the desk
+published: "2026-11-26"
 ---
 
 ## Not everything in the pantry is shareable

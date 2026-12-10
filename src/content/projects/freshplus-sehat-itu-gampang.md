@@ -19,6 +19,7 @@ tags:
 link: https://www.instagram.com/sehatitugampang/
 linkLabel: See the Instagram page
 cardLabel: Read the Freshplus case
+published: "2026-12-09"
 ---
 
 ## Healthy sounds like homework

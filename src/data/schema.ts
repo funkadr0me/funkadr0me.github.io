@@ -33,7 +33,8 @@ function person(site: URL): Node {
     url: absolute('/', site),
     ...(settings.portrait && { image: absolute(settings.portrait, site) }),
     description: resume.summary, // in the third person, unlike the site's own lines
-    ...(current && { jobTitle: current.role, worksFor: { '@type': 'Organization', name: current.org } }),
+    // The employer has its own @id so every page names the same organization (squirrelscan flagged it without one).
+    ...(current && { jobTitle: current.role, worksFor: { '@type': 'Organization', '@id': absolute('/#employer', site), name: current.org } }),
     address: { '@type': 'PostalAddress', addressLocality: settings.location, addressCountry: 'ID' },
     knowsAbout,
     knowsLanguage: resume.languages.map((language) => languageCodes[language.name] ?? language.name),

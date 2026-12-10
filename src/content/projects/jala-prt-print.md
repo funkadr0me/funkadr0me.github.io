@@ -18,6 +18,7 @@ tags:
 - label: Ogilvy & Mather Jakarta
   tone: ink
 cardLabel: Read the Jala PRT case
+published: "2026-11-18"
 ---
 
 Jala PRT, the national network for domestic workers' advocacy, wanted people to see that the helpers in their homes can need help too. So the series shrank each worker to the size of her chore and handled her like part of it: wrung like laundry, dunked like a plate, twisted like a mop. Under each picture, one line: "When domestic helpers themselves need help."

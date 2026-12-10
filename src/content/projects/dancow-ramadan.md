@@ -18,6 +18,7 @@ tags:
 link: https://www.youtube.com/watch?v=f6PgqFgOb3c
 linkLabel: Watch the film
 cardLabel: Read the Dancow case
+published: "2026-12-09"
 ---
 
 People often skipped milk during Ramadan, since it didn't pass for a festive drink, and Dancow didn't usually spend on the season the way other brands did. That year the client bit the bullet. We picked the one moment when a glass makes the most sense, suhoor, with a whole day of fasting ahead: kids with drums and pans wake a quiet street, and a family gathers at the table with milk poured.

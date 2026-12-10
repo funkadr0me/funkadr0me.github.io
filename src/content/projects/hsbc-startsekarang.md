@@ -20,6 +20,7 @@ tags:
 link: https://www.youtube.com/watch?v=lw-SxQ9ZfFM
 linkLabel: Watch a campaign film
 cardLabel: 'Read the #StartSekarang case'
+published: "2026-11-18"
 ---
 
 ## Known for one card

@@ -17,6 +17,7 @@ tags:
 - label: Ogilvy & Mather Jakarta
   tone: ink
 cardLabel: Read the Milo case
+published: "2026-11-25"
 ---
 
 ## The pride and joy

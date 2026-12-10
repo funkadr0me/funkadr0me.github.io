@@ -17,6 +17,7 @@ tags:
 - label: J. Walter Thompson Jakarta
   tone: ink
 cardLabel: Read the OPPO case
+published: "2026-11-18"
 ---
 
 ## Chasing the perfect moment
