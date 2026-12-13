@@ -7,6 +7,7 @@
 
 import { initFlipHeadline } from './flip-headline';
 import { initLoopToggle } from './loop-control';
+import { initEgg } from './egg';
 
 const root = document.documentElement;
 const motionOn = root.classList.contains('motion');
@@ -16,6 +17,8 @@ if (motionOn) {
   initLoopToggle();
   initFlipHeadline();
 }
+
+initEgg(); // PROTOTYPE: the headline period's easter egg; works with motion off too
 
 // Scroll reveals (also drives the claret band's wipe) -------------------------
 const revealTargets = document.querySelectorAll<HTMLElement>('[data-reveal], [data-wipe]');

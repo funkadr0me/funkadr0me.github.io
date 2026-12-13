@@ -255,3 +255,72 @@ html.motion [data-wipe] {
     clip-path: none !important;
   }
 }
+
+/* PROTOTYPE · The headline's period is an easter egg -------------- */
+/* A claret period that links to the Word sort game. Its tap area is 44px at least, centred on the dot.
+   It pulses three times once the first headline change has landed (under five seconds, so no pause
+   control is needed), then stays still; a visitor who has found it never sees the pulse again.
+   Hover or keyboard focus shows the tooltip; on a touchscreen the first tap shows it and the second opens
+   the game (egg.ts). Esc closes it. The tooltip's words come from data-tip, so they aren't page text. */
+.egg {
+  --dot-y: 0.25em; /* the dot's centre, above the bottom of the line */
+  position: relative;
+  display: inline-block;
+  color: var(--claret);
+  text-decoration: none;
+}
+.egg:hover, .egg:active { color: var(--claret); }
+/* The tail rises in with a transform, which traps the tooltip under the intro; lift the whole tail above it. */
+.flip-rest:has(.egg) { position: relative; z-index: 3; }
+.egg::before { /* the tap area */
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: var(--dot-y);
+  width: max(44px, 0.6em);
+  height: max(44px, 0.6em);
+  transform: translate(-50%, 50%);
+}
+.egg::after { /* the pulse ring */
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: var(--dot-y);
+  width: 0.16em;
+  height: 0.16em;
+  border-radius: 50%;
+  background: var(--claret);
+  opacity: 0;
+  transform: translate(-50%, 50%);
+  pointer-events: none;
+}
+.motion .egg[data-pulse]::after { animation: egg-pulse 1.4s var(--ease-out) 3; }
+@keyframes egg-pulse {
+  from { opacity: 0.45; transform: translate(-50%, 50%) scale(1); }
+  to   { opacity: 0;    transform: translate(-50%, 50%) scale(4.5); }
+}
+.egg:focus-visible { outline: none; }
+.egg:focus-visible::before { outline: 2px solid var(--claret); outline-offset: -2px; border-radius: var(--radius-sm); }
+
+.egg-tip {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: calc(100% - var(--dot-y) + 26px);
+  display: none;
+  padding: 8px 12px;
+  border: 1px solid var(--color-ink);
+  border-radius: var(--radius-sm);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0;
+  white-space: nowrap;
+  transform: translateX(-90%);
+}
+.egg-tip::before { content: attr(data-tip); }
+.egg-tip::after { content: "Play →"; display: block; color: var(--claret); }
+.egg:hover .egg-tip, .egg:focus-visible .egg-tip, .egg[data-open] .egg-tip { display: block; }
+.egg[data-closed] .egg-tip { display: none; }
