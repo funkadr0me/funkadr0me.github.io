@@ -16,8 +16,8 @@ const hasWritingSection = (await getWriting()).length >= WRITING_SECTION_MIN;
 
 const links = [
   { href: '/#work', label: 'Work' },
+  { href: '/#about', label: 'About' }, // About and Experience are one screen since December 14, 2026
   ...(hasWritingSection ? [{ href: '/#writing', label: 'Writing' }] : []),
-  { href: '/#experience', label: 'Experience' },
   { href: '/#contact', label: 'Contact' },
   // The look says what a click does: plain links go to a part of the home page; the button opens another page.
   { href: '/resume/', label: 'Resume', action: true },

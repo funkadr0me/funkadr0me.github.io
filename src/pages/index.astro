@@ -32,6 +32,8 @@ const rolesSentence = roles.length > 1 ? `${roles.slice(0, -1).join(', ')} and $
 
 // A value like "Medium · Bukalapak Product Design" is shown one part to a line.
 const parts = (value: string) => value.split(' · ');
+// Every company from the experience list, newest first, for the About screen's "Experience" row.
+const companies = experience.flatMap((job) => parts(job.org));
 ---
 
 <BaseLayout schema={{ type: 'ProfilePage' }}>
@@ -103,7 +105,27 @@ const parts = (value: string) => value.split(' · ');
         )}
         <p class="roles">{rolesSentence}.</p>
       </div>
-      <ScrollCue href={writingSection ? '#writing' : '#experience'} label={writingSection ? 'Next: Writing' : 'Next: Experience'} />
+      {/* Where Purna worked and what the work won, on the same screen as the story (December 14, 2026: About and
+          Experience became one screen; the full history is on the resume page, which the nav links). */}
+      <div class="proof">
+        <div class="proof-row">
+          <span class="proof-label">Experience</span>
+          <div class="proof-marks">
+            {companies.map((company) => companyLogos[company]
+              ? <img class="proof-logo" src={companyLogos[company]} alt={company} loading="lazy" {...logoSize(companyLogos[company], 1700, 20, 30)} />
+              : <span class="proof-name">{company}</span>)}
+          </div>
+        </div>
+        <div class="proof-row">
+          <span class="proof-label">Awards</span>
+          <ul class="proof-marks proof-awards">
+            {awards.map((award) => (
+              <li class="award-entry"><span class="award-title">{award.name}</span><span class="award-detail">{award.detail}</span></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <ScrollCue href={writingSection ? '#writing' : '#contact'} label={writingSection ? 'Next: Writing' : 'Next: Contact'} />
     </div>
   </section>
 
@@ -119,43 +141,12 @@ const parts = (value: string) => value.split(' · ');
         </a>
       ))}
     </div>
-    <ScrollCue href="#experience" label="Next: Experience" />
+    <ScrollCue href="#contact" label="Next: Contact" />
   </section>
   )}
 
-  <!-- Experience and awards: one screen -->
-  <section class="container section top" id="experience">
-    <SectionHeader title="The road so far"><a class="u-draw" href={links.resume}>Full resume</a></SectionHeader>
-    <div class="jobs">
-      {experience.map((job, i) => (
-        <div class="job grid-12" data-reveal style={`--d: ${i * 0.05}s`}>
-          <span class="years body-sm muted">{job.years}</span>
-          <span class="role">{job.role}</span>
-          <span class="org muted">
-            {parts(job.org).map((company) => companyLogos[company]
-              ? <img class="org-logo" src={companyLogos[company]} alt={company} loading="lazy" {...logoSize(companyLogos[company], 1700, 20, 30)} />
-              : <span class="org-name">{company}</span>)}
-          </span>
-        </div>
-      ))}
-    </div>
-    <div class="awards-block">
-      <h3 class="awards-label body-sm muted">Awards</h3>
-      <div class="awards">
-        {awards.map((award, i) => (
-          <div class="award" data-reveal style={`--d: ${i * 0.08}s`}>
-            {award.logo && <span class="award-mark"><img class="award-logo" src={award.logo} alt="" loading="lazy" {...logoSize(award.logo, 2800, 24, 36)} /></span>}
-            <span class="award-name">{award.name}</span>
-            <span class="body-sm muted">{award.detail.split('\n').map((line, j) => <>{j > 0 && <br />}{line}</>)}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-    <ScrollCue href="#contact" label="Next: Contact" />
-  </section>
-
-  <!-- Contact: the second claret band; with the footer it makes the last screen -->
-  <section class="contact" id="contact" data-wipe>
+  <!-- Contact: on paper, between the claret About band and the claret footer; with the footer it makes the last screen -->
+  <section class="contact" id="contact">
     <div class="container contact-inner">
       <h2 class="headline-display">{settings.contactHeadline}</h2>
       <div class="contact-body grid-12">

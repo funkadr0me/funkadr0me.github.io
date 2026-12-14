@@ -243,10 +243,10 @@ content:
       - name: name
         type: string
       - name: detail
-        label: Detail (one line per win)
-        type: text
+        label: Result and year, one short line (shown under the name on the About screen)
+        type: string
       - name: logo
-        label: Logo (shown in ink, keep it on a transparent background)
+        label: Logo (not shown at the moment)
         type: image
 
   - name: logos

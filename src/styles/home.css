@@ -134,8 +134,8 @@ html { scrollbar-color: var(--color-rule) var(--color-paper); }
 .section, .about-inner, .contact-inner { position: relative; }
 .section > .cue, .about-inner > .cue, .contact-inner > .cue { position: absolute; left: var(--space-margin); bottom: var(--space-xs); }
 .section.top:has(> .cue) { padding-bottom: calc(44px + var(--space-sm)); } /* room for the cue under the last row */
-.about .cue, .contact .cue { color: var(--color-accent-ink); }
-.about .cue:hover, .contact .cue:hover { color: var(--color-accent-ink); }
+.about .cue { color: var(--color-accent-ink); }
+.about .cue:hover { color: var(--color-accent-ink); }
 
 /* Work, About and Experience are each one screen tall at least (the hero is too), so every cue lands in the same
    place. The sections are scrolled to just under the header, so each height takes off what its scroll margin leaves. */
@@ -162,7 +162,7 @@ html.motion:has(.hero) { scroll-snap-type: y proximity; }
 
 .section { padding-bottom: var(--rhythm); display: flex; flex-direction: column; gap: var(--space-md); }
 .section.top { padding-top: var(--rhythm); padding-bottom: 0; }
-/* Nav jumps (#work, #writing, #experience, #contact) land with the section's heading just under the
+/* Nav jumps (#work, #writing, #contact) land with the section's heading just under the
    sticky nav, skipping the section's own top padding, so a section sized to one screen shows whole. */
 .section[id] { scroll-margin-top: calc(var(--header-h) + var(--space-sm)); }
 .section.top[id] { scroll-margin-top: calc(var(--header-h) + var(--space-sm) - var(--rhythm)); }
@@ -238,46 +238,73 @@ html.motion:has(.hero) { scroll-snap-type: y proximity; }
 .post:hover .post-title { color: var(--color-accent); }
 .post-source { grid-column: 9 / -1; display: flex; flex-direction: column; }
 
-/* 6 · Experience: a table of years, roles and houses ---------------------------------- */
+/* 6 · Experience (December 14, 2026, part of the About screen): where Purna worked and the awards ------- */
 
-.jobs { display: flex; flex-direction: column; }
-.job { align-items: baseline; row-gap: var(--space-2xs, 4px); padding-block: var(--space-xs); border-bottom: 1px solid var(--color-rule); }
-.years { grid-column: 1 / span 3; font-variant-numeric: tabular-nums; }
-.role { grid-column: 4 / span 5; font-family: var(--font-display); font-size: var(--text-role-s); line-height: 1.2; letter-spacing: -0.36px; }
-.org { grid-column: 9 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs) var(--space-sm); }
-/* Company logos are ink PNGs on transparent (public/images/logos). */
-.org-logo { flex-shrink: 0; object-fit: contain; } /* size set per logo by logoSize(): similar area, 18 to 34px tall */
+/* Only `.role` stays from the old experience table: the nav's label takes this style too. */
+.role { font-family: var(--font-display); font-size: var(--text-role-s); line-height: 1.2; letter-spacing: -0.36px; }
 
-/* 7 · Awards: four across, parted by hairlines ------------------------------------- */
+/* Two rows under the story, parted by hairlines on claret: the companies' logos (one line on a wide screen)
+   and the awards as plain text, name over result and year. Nothing here is a link. */
+.proof { grid-column: 1 / -1; display: grid; gap: var(--space-margin); padding-top: var(--space-margin); border-top: 1px solid var(--color-rule-on-accent); }
+.proof-row { display: grid; grid-template-columns: 7rem 1fr; align-items: center; gap: var(--space-sm); }
+.proof-row + .proof-row { border-top: 1px solid var(--color-rule-on-accent); padding-top: var(--space-margin); }
+.proof-label { font-size: 14px; line-height: 20px; }
+.proof-marks { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-margin) 56px; margin: 0; padding: 0; list-style: none; }
+.proof-logo { flex-shrink: 0; object-fit: contain; filter: brightness(0) invert(1); } /* ink PNGs shown in paper on the claret */
+@media (min-width: 40.0625rem) { .proof-row:first-child .proof-marks { column-gap: clamp(20px, 2.8vw, 48px); } }
+.award-entry { display: grid; gap: 4px; }
+.award-title { font-family: var(--font-display); font-size: 20px; line-height: 24px; }
+.award-detail { font-size: 14px; line-height: 20px; }
 
-.awards-block { display: flex; flex-direction: column; gap: var(--space-xs); }
-.awards-label { font-weight: 400; }
-.awards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--color-rule); }
-.award { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-xs); padding: var(--space-sm) var(--space-gutter); border-left: 1px solid var(--color-rule); }
-.award:first-child { padding-left: 0; border-left: 0; }
-/* Award logos in one ink treatment, whatever colour the file is (they need transparent backgrounds). */
-.award-mark { display: flex; align-items: flex-end; height: 36px; } /* one box height, so the names line up */
-.award-logo { flex-shrink: 0; object-fit: contain; object-position: left center; filter: brightness(0); opacity: 0.88; }
-.award-name { font-family: var(--font-display); font-size: var(--text-role-s); line-height: 1.15; letter-spacing: -0.36px; overflow-wrap: break-word; min-width: 0; }
+/* The whole screen fits under the header: on wide windows everything follows the window's height, full size from
+   900px tall, so a shorter laptop still sees it all. */
+.about-inner { padding-block: 48px 88px; align-content: center; row-gap: 48px; }
+@media (min-width: 60.0625rem) {
+  .about-inner { padding-block: clamp(14px, calc(18vh - 114px), 48px) clamp(52px, calc(20vh - 92px), 88px); row-gap: clamp(14px, 4.4vh, 48px); }
+  .about-head { font-size: clamp(34px, 6.4vh, 58px); line-height: 1.1; }
+  .about-portrait { width: clamp(120px, calc(62vh - 302px), 256px); }
+  .about-text p { font-size: clamp(18px, 3.2vh, 29px); line-height: 1.3; }
+  .about-body { gap: clamp(12px, 3.6vh, 24px); }
+  .about-writing { margin-top: 0; }
+  .roles { padding-top: clamp(10px, 2.4vh, 16px); }
+  .proof { gap: clamp(14px, 4.2vh, 32px); padding-top: clamp(14px, 4.2vh, 32px); }
+  .proof-row + .proof-row { padding-top: clamp(14px, 4.2vh, 32px); }
+  .award-title { font-size: clamp(16px, 2.2vh, 20px); line-height: 1.2; }
+}
+@media (min-width: 60.0625rem) and (max-height: 41rem) {
+  .proof { gap: 20px; padding-top: 20px; }
+  .proof-row + .proof-row { padding-top: 20px; }
+}
+/* Narrower laptops: smaller logos, so they stay on one line. */
+@media (min-width: 60.0625rem) and (max-width: 70rem) {
+  .proof-row:first-child .proof-marks { column-gap: 16px; }
+  .proof-row:first-child .proof-logo { zoom: 0.84; }
+  /* The story's column is narrower here and wraps to more lines, so its type follows the height a little less. */
+  .about-text p { font-size: clamp(18px, 2.8vh, 26px); }
+}
+@media (max-width: 40rem) {
+  .about-inner { row-gap: 40px; }
+  .proof-row { grid-template-columns: 1fr; gap: var(--space-sm); }
+  .proof-marks { gap: 24px 32px; }
+}
 
-/* 8 · Contact: the claret band: the statement, then the plain way to reach me --------- */
+/* 8 · Contact: on paper, the statement, then the plain way to reach me ----------------------- */
 
-/* The second claret band (the About band's treatment, wiping in). Contact and the footer make the last screen,
-   so the jump from Experience lands on a clean screen, and the statement sits in the middle of the band. It is not
+/* Since December 14, 2026 the page ends claret About, Contact on paper, claret footer. Contact and the footer make
+   the last screen, so the jump from About lands on a clean screen, and the statement sits in the middle. It is not
    a snap point: the jump position is also the end of the page, so there is nothing to settle into. */
-.contact { min-height: calc(var(--screen) - var(--footer-h)); display: flex; background: var(--color-accent); color: var(--color-accent-ink); }
+.contact { min-height: calc(var(--screen) - var(--footer-h)); display: flex; }
 .contact-inner { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; gap: var(--space-md); padding-block: var(--rhythm); }
-.contact h2 { max-width: 14ch; color: var(--color-accent-ink); }
+.contact h2 { max-width: 14ch; }
 .contact-body { row-gap: var(--space-md); align-items: end; }
 .contact-text { grid-column: 1 / span 6; font-size: var(--text-lead); line-height: 1.45; max-width: 32rem; }
-/* The address and LinkedIn are a pair of buttons on the right edge. */
+/* The address and LinkedIn are a pair of buttons on the right edge: the address filled in ink, LinkedIn outlined. */
 .contact-links { grid-column: 7 / -1; justify-self: end; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-sm); }
-/* On claret the pair inverts: the address is a paper button with ink text, LinkedIn an outline in paper. */
-.contact .contact-links .btn.primary { background: var(--color-accent-ink); color: var(--color-ink); border-color: var(--color-accent-ink); }
-.contact .contact-links .btn.primary:hover { background: transparent; color: var(--color-accent-ink); }
-.contact .contact-links .btn.secondary { background: transparent; color: var(--color-accent-ink); border-color: var(--color-accent-ink); }
-.contact .contact-links .btn.secondary:hover { background: var(--color-accent-ink); color: var(--color-ink); }
-.contact .contact-links .btn:focus-visible { outline-color: var(--color-accent-ink); }
+.contact .contact-links .btn.primary:hover { background: var(--claret); border-color: var(--claret); }
+
+/* The footer is claret on the home page only, closing the page as About opens it. */
+body:has(.hero) footer { background: var(--claret); border-top: 0; }
+body:has(.hero) footer :is(.mark, .where) { color: var(--background); }
 
 @media (max-width: 60rem) {
   .hero { padding-block: var(--space-md) var(--space-xs); gap: var(--space-md); }
@@ -285,13 +312,6 @@ html.motion:has(.hero) { scroll-snap-type: y proximity; }
   .contact-links { justify-self: stretch; justify-content: flex-start; }
   .about-portrait, .about-body { grid-row: auto; }
   .about-portrait { grid-column: 1 / -1; width: min(100%, 12rem); }
-  .years, .role, .org { grid-column: 1 / -1; }
-  /* Stacked, a row needs air: the logo 12px under the role and 16px clear of each hairline. */
-  .job { padding-block: var(--space-sm); }
-  .org { margin-top: var(--space-xs); }
-  .awards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .award:nth-child(odd) { padding-left: 0; border-left: 0; }
-  .award:nth-child(n + 3) { border-top: 1px solid var(--color-rule); }
 }
 
 /* The smallest or shortest phones (a 320px wide one wraps the header to 163px): less air in the hero, so it
