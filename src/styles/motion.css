@@ -256,7 +256,7 @@ html.motion [data-wipe] {
   }
 }
 
-/* PROTOTYPE · The headline's period is an easter egg -------------- */
+/* The headline's period is an easter egg -------------- */
 /* A claret period that links to the Word sort game. Its tap area is 44px at least, centred on the dot.
    It pulses three times once the first headline change has landed (under five seconds, so no pause
    control is needed), then stays still; a visitor who has found it never sees the pulse again.

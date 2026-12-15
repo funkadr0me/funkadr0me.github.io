@@ -1,4 +1,4 @@
-// PROTOTYPE: the headline's period is an easter egg that opens the Word sort game.
+// The headline's period is an easter egg that opens the Word sort game.
 // Pulses three times once the first headline change has landed (motion only), unless the visitor has found
 // it before. On a touchscreen the first tap shows the tooltip and the second follows the link. Esc closes it.
 

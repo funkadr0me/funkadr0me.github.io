@@ -249,6 +249,34 @@ content:
         label: Logo (not shown at the moment)
         type: image
 
+  - name: word-sort
+    label: Word sort (the game)
+    type: file
+    path: src/content/word-sort.json
+    format: json
+    fields:
+      - name: title
+        label: Name of the game
+        type: string
+      - name: intro
+        label: How to play, one line
+        type: string
+      - name: tip
+        label: Tooltip on the headline's period
+        type: string
+      - name: groups
+        label: Groups (a game deals four of them, three words from each)
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: What the words have in common
+            type: string
+          - name: words
+            label: Words (three or more, short; a word may sit in two groups as a trap)
+            type: string
+            list: true
+
   - name: logos
     label: Company logos
     type: file

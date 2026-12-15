@@ -5,7 +5,7 @@ import Email from '../components/Email.astro';
 import ScrollCue from '../components/ScrollCue.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import SectionHeader from '../components/SectionHeader.astro';
-import { settings, getProjects, getWriting, experience, awards, companyLogos, logoSize, links, WRITING_SECTION_MIN } from '../data/site';
+import { settings, getProjects, getWriting, experience, awards, companyLogos, logoSize, links, wordSort, WRITING_SECTION_MIN } from '../data/site';
 import { PORTRAIT_WIDTHS, responsive } from '../data/pictures';
 
 const projects = await getProjects();
@@ -24,9 +24,9 @@ const writingSection = writing.length >= WRITING_SECTION_MIN; // otherwise the p
 const { verbs, nouns } = settings;
 const first = { verb: verbs[0], noun: nouns[0] };
 const headline = `${first.verb} ${first.noun} ${settings.headlineTail}`;
-// PROTOTYPE: the easter egg sits on the tail's closing period; the tooltip line is a placeholder.
+// The easter egg sits on the tail's closing period (src/scripts/egg.ts).
 const eggTail = settings.headlineTail.endsWith('.') ? settings.headlineTail.slice(0, -1) : '';
-const eggTip = 'Wanna stack some words just like me?';
+const eggTip = wordSort.tip;
 const roles = settings.roles.length ? settings.roles : [settings.label];
 const rolesSentence = roles.length > 1 ? `${roles.slice(0, -1).join(', ')} and ${roles.at(-1)}` : roles[0];
 
@@ -45,10 +45,10 @@ const companies = experience.flatMap((job) => parts(job.org));
           <span class="flip-slot" data-flip-verb><span class="flip-word" aria-hidden="true">{first.verb}</span></span>{' '/* so the text reads "Shuffling words", not "Shufflingwords"; a flex line ignores it */}
           <span class="flip-slot" data-flip-noun><span class="flip-word" aria-hidden="true">{first.noun}</span></span>
         </span>{' '}
-        {/* PROTOTYPE: the headline's closing period is an easter egg, a link to the Word sort game.
+        {/* The headline's closing period is an easter egg, a link to the Word sort game.
              The words stay hidden from screen readers (the h1's aria-label reads the sentence); the link is not. */}
         {eggTail ? (
-          <span class="flip-rest" style="--i: 1"><span aria-hidden="true">{eggTail}</span><a class="egg" href="/play/index.html" aria-label={`${eggTip} Play Word sort`} data-egg><span aria-hidden="true">.</span><span class="egg-tip" data-tip={eggTip} aria-hidden="true"></span></a></span>
+          <span class="flip-rest" style="--i: 1"><span aria-hidden="true">{eggTail}</span><a class="egg" href="/play/" aria-label={`${eggTip} Play ${wordSort.title}`} data-egg><span aria-hidden="true">.</span><span class="egg-tip" data-tip={eggTip} aria-hidden="true"></span></a></span>
         ) : (
           <span class="flip-rest" aria-hidden="true" style="--i: 1">{settings.headlineTail}</span>
         )}

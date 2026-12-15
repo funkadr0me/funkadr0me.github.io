@@ -36,6 +36,7 @@ Content and code are separate; the CMS only touches `src/content/` and `public/i
 | Writing | `src/content/writing/*.md` | Markdown collection |
 | Experience, awards (the home page's short lists) | `src/content/experience.json`, `awards.json` | JSON lists |
 | Resume page (summary, full job history, skills, education, awards, languages) | `src/content/resume.json` | JSON |
+| Word sort, the game (name, how-to line, tooltip, groups of words) | `src/content/word-sort.json` | JSON |
 | Uploaded images | `public/images/` → `/images/...` | |
 
 - Collections are defined in `src/content.config.ts` (glob loaders; `z` from `astro/zod`). The schema tolerates the CMS's empty values (`""`/`null`).
@@ -67,6 +68,7 @@ src/pages/index.astro          home page (hero, work index, the About screen wit
 src/pages/work/[id].astro      case study pages
 src/pages/writing/[id].astro   article pages
 src/pages/resume.astro         the resume page (/resume/), also the source of the PDF
+src/pages/play.astro           Word sort, the small game behind the headline's period (/play/)
 src/pages/404.astro            the not-found page GitHub Pages serves for any missing address
 src/pages/sitemap.xml.ts       the sitemap; add a new hand-made page to its list (project and writing pages are automatic)
 src/pages/robots.txt.ts        robots.txt: everything may be crawled; points at the sitemap
@@ -137,7 +139,15 @@ Ported from `prototypes/split-flap.html`, look **"C · Type"** (kept as the refe
 - Words chosen November 2026, in turning order: Shuffling words, Designing prompts, Juggling tone, Mapping personas, Trimming labels, Testing flows, Tuning scripts, Shaping voices, Crafting stories, Making journeys. Ten verbs and ten nouns, so the loop keeps these ten pairs (the owner paired them; "Making journeys" is deliberate); a click on one word still mixes them, so every verb has to read with every noun.
 - Hero button: one, "Read the case studies" (to #work). Resume and Contact are left to the nav, which shows on every page, so the hero repeats neither; "Give me a shout." is only the contact headline.
 - Open: whether a combination should link to a project (not built).
-- Easter egg, a prototype (December 13, 2026): the headline's closing period is a claret link to a word-grouping game, "Word sort" (`prototypes/word-sort.html`, own code, not NYT Connections: their name and tile colors are theirs, and the open-source clones are GPL or unlicensed React). It pulses three times about four seconds after load (under five seconds, so it needs no pause control), never again once found (`localStorage` `egg-found`); hover or focus shows the tooltip, a touchscreen's first tap shows it and the second opens the game, Esc closes it; a 44px tap area sits over the dot (`src/scripts/egg.ts`, end of `motion.css`). The egg only appears when `headlineTail` ends in a period. The 404 page has a visible way in ("Lost? Sort some words"). For now the game is a copy at `public/play/index.html` (links point to `/play/index.html`, since the dev server doesn't open `/play/`), with a placeholder puzzle; the tooltip line is Purna's draft. Still to do before it is real: Purna's puzzles and copy, the page built in the site's layout with puzzles in Pages CMS, and the sitemap.
+- Easter egg (December 13-15, 2026): the headline's closing period is a claret link to the game, Word sort (`/play/`, next section). It pulses three times about four seconds after load (under five seconds, so it needs no pause control), never again once found (`localStorage` `egg-found`); hover or focus shows the tooltip (`tip` in `word-sort.json`), a touchscreen's first tap shows it and the second opens the game, Esc closes it; a 44px tap area sits over the dot (`src/scripts/egg.ts`, end of `motion.css`). The egg only appears when `headlineTail` ends in a period. The 404 page has the visible way in ("Lost? Sort some words"). A "30-second version" link in the hero was tried and dropped (owner's call, December 14, 2026: too much).
+
+## Word sort (the game on /play/)
+
+- Twelve words, four groups of three (owner's call, December 15, 2026, over four of four: most of the owner's lists hold three words, it is quicker, and the tiles fit a phone). Own code, no library. Keep it unlike NYT Connections, whose name and tile colors are theirs; the open-source clones are GPL or unlicensed React.
+- `src/content/word-sort.json` ("Word sort (the game)" in Pages CMS) holds the name, the how-to line, the tooltip and the groups: nine now, five of them the owner's. Each game deals four groups and three words from each, and "Play again" goes through the rest before one comes back. A group needs three different words, or `site.ts` leaves it out.
+- A word may sit in two groups as a trap ("Scripts" is a thing Purna tunes and part of a TV production). `src/scripts/word-sort-deal.ts` only deals boards that sort one way; it knows about an overlap only when the word is listed in both groups.
+- `src/scripts/word-sort.ts` runs the board: real buttons, a status line that is read out, four mistakes. Solved groups take ink, oxford, teal and claret and always say their name. Submit and Deselect all use `aria-disabled`, not `disabled`, so keyboard focus isn't dropped. With motion on, tiles fold into the band. Without JavaScript the page lists the groups.
+- `prototypes/word-sort.html` is the first version (sixteen words), kept for reference.
 
 ## Still to fill in (content)
 

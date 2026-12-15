@@ -1,0 +1,16 @@
+{
+  "title": "Word sort",
+  "intro": "Twelve words, four groups of three. Pick three that belong together.",
+  "tip": "Wanna stack some words just like me?",
+  "groups": [
+    { "name": "Ways to say less", "words": ["Trim", "Cut", "Tighten", "Shorten"] },
+    { "name": "On a button", "words": ["Save", "Cancel", "Retry", "Done"] },
+    { "name": "Tones of voice", "words": ["Warm", "Plain", "Playful", "Calm"] },
+    { "name": "Things this writer tunes", "words": ["Prompts", "Labels", "Scripts", "Flows"] },
+    { "name": "On a TV production", "words": ["Scripts", "Stage", "Actors"] },
+    { "name": "Advertising media", "words": ["Digital", "Electronic", "Print"] },
+    { "name": "Atomic design", "words": ["Atoms", "Molecules", "Organisms"] },
+    { "name": "Design process", "words": ["Discover", "Define", "Develop", "Deliver"] },
+    { "name": "Donald Duck’s nephews", "words": ["Huey", "Dewey", "Louie"] }
+  ]
+}

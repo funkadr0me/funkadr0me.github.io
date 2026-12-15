@@ -18,7 +18,7 @@ if (motionOn) {
   initFlipHeadline();
 }
 
-initEgg(); // PROTOTYPE: the headline period's easter egg; works with motion off too
+initEgg(); // The headline period's easter egg; works with motion off too
 
 // Scroll reveals (also drives the claret band's wipe) -------------------------
 const revealTargets = document.querySelectorAll<HTMLElement>('[data-reveal], [data-wipe]');

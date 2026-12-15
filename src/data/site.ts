@@ -9,6 +9,7 @@ import experienceJson from '../content/experience.json';
 import awardsJson from '../content/awards.json';
 import logosJson from '../content/logos.json';
 import resumeJson from '../content/resume.json';
+import wordSortJson from '../content/word-sort.json';
 
 export type TagTone = 'claret' | 'oxford' | 'teal' | 'ink';
 
@@ -57,6 +58,13 @@ export interface Settings {
 
 export const settings = settingsJson as Settings;
 export const experience: { years: string; role: string; org: string }[] = experienceJson;
+/** The game on /play/ (src/scripts/word-sort.ts). A group needs three different words to be dealt. */
+export const wordSort = {
+  ...wordSortJson,
+  groups: wordSortJson.groups
+    .map(({ name, words }) => ({ name, words: [...new Set(words.map((word) => word.trim()).filter(Boolean))] }))
+    .filter((group) => group.words.length >= 3),
+};
 export const awards: { name: string; detail: string; logo?: string }[] = awardsJson;
 /**
  * A logo's display size, so wide wordmarks and compact marks carry similar visual weight:
