@@ -123,25 +123,25 @@
   "education": [
     {
       "degree": "Bachelor’s Degree in Communication Studies",
-      "school": "Universitas Indonesia",
+      "school": "Universitas Indonesia", "logo": "/images/logos/universitas-indonesia.png",
       "dates": "2003 - 2007"
     }
   ],
   "certifications": [
     {
       "name": "Google Project Management",
-      "issuer": "Google",
+      "issuer": "Google", "logo": "/images/logos/google.png",
       "date": "February 2025"
     }
   ],
   "awards": [
-    { "name": "Clio Awards", "year": "2012", "detail": "2 Bronze, “Jala PRT” print ad series" },
-    { "name": "Cannes Lions", "year": "2011", "detail": "Shortlist, Press category, “Jala PRT - Clothes”" },
-    { "name": "Citra Pariwara", "year": "2011", "detail": "1 Silver and 1 Bronze, “Jala PRT - Clothes”" },
-    { "name": "Campaign Brief, The Work", "year": "2011", "detail": "Accepted, “Jala PRT” print ad series" },
-    { "name": "London International Awards", "year": "2011", "detail": "Finalist, Press category, “Jala PRT”" },
-    { "name": "Asian Television Awards", "year": "2011", "detail": "Nominee, Best Preschool Education Programme, Jalan Sesama, “Momon Run Momon” episode" },
-    { "name": "Citra Pariwara", "year": "2009", "detail": "Finalist, Daun Muda Award" }
+    { "name": "Clio Awards", "logo": "/images/awards/clio.png", "year": "2012", "detail": "2 Bronze, “Jala PRT” print ad series" },
+    { "name": "Cannes Lions", "logo": "/images/awards/cannes-lions.png", "year": "2011", "detail": "Shortlist, Press category, “Jala PRT - Clothes”" },
+    { "name": "Citra Pariwara", "logo": "/images/awards/citra-pariwara.png", "year": "2011", "detail": "1 Silver and 1 Bronze, “Jala PRT - Clothes”" },
+    { "name": "Campaign Brief, The Work", "logo": "/images/awards/campaign-brief-the-work.png", "year": "2011", "detail": "Accepted, “Jala PRT” print ad series" },
+    { "name": "London International Awards", "logo": "/images/awards/london-international-awards.png", "year": "2011", "detail": "Finalist, Press category, “Jala PRT”" },
+    { "name": "Asian Television Awards", "logo": "/images/awards/asian-television-awards.png", "year": "2011", "detail": "Nominee, Best Preschool Education Programme, Jalan Sesama, “Momon Run Momon” episode" },
+    { "name": "Citra Pariwara", "logo": "/images/awards/citra-pariwara.png", "year": "2009", "detail": "Finalist, Daun Muda Award" }
   ],
   "languages": [
     { "name": "Bahasa Indonesia", "level": "Native" },
