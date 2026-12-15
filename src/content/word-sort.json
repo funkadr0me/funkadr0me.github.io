@@ -1,7 +1,7 @@
 {
   "title": "Word sort",
   "intro": "Twelve words, four groups of three. Pick three that belong together.",
-  "tip": "Wanna stack some words just like me?",
+  "tip": "Ah! You found an Easter egg. Fancy a game?",
   "groups": [
     { "name": "Ways to say less", "words": ["Trim", "Cut", "Tighten", "Shorten"] },
     { "name": "On a button", "words": ["Save", "Cancel", "Retry", "Done"] },

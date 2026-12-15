@@ -320,6 +320,8 @@ html.motion [data-wipe] {
   white-space: nowrap;
   transform: translateX(-90%);
 }
+/* On a phone the line wraps, so a longer one can't run off the screen's left edge. */
+@media (max-width: 40rem) { .egg-tip { width: 15rem; white-space: normal; } }
 .egg-tip::before { content: attr(data-tip); }
 .egg-tip::after { content: "Play →"; display: block; color: var(--claret); }
 .egg:hover .egg-tip, .egg:focus-visible .egg-tip, .egg[data-open] .egg-tip { display: block; }
