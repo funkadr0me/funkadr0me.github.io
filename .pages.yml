@@ -340,6 +340,9 @@ content:
             type: string
           - name: dates
             type: string
+          - name: logo
+            label: Logo (page only; shown in ink, keep it on a transparent background)
+            type: image
       - name: certifications
         type: object
         list: true
@@ -350,6 +353,9 @@ content:
             type: string
           - name: date
             type: string
+          - name: logo
+            label: Logo (page only; shown in ink, keep it on a transparent background)
+            type: image
       - name: awards
         label: Awards (newest first)
         type: object
@@ -363,6 +369,9 @@ content:
           - name: detail
             label: What it was for
             type: string
+          - name: logo
+            label: Logo (page only; shown in ink, keep it on a transparent background)
+            type: image
       - name: languages
         type: object
         list: true

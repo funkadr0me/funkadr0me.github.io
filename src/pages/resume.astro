@@ -7,12 +7,19 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/Button.astro';
 import Email from '../components/Email.astro';
-import { resume, settings, RESUME_PDF } from '../data/site';
+import { resume, settings, companyLogos, logoSize, RESUME_PDF } from '../data/site';
 
 const siteHost = new URL(Astro.site ?? 'https://purnadyka.com').host;
 // A reserved ".example" address (a stand-in) shows as plain text, a real one as a link.
 const isPlaceholder = resume.website.endsWith('.example');
 const linkedinText = settings.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+
+// Logos are for the screen only and add nothing a reader can't get from the text beside them.
+// A company's logo is the one whose name in logos.json starts its name here ("J. Walter Thompson Worldwide").
+const companyLogo = (company: string) => Object.entries(companyLogos).find(([name]) => company.startsWith(name))?.[1];
+const education: { degree: string; school: string; dates: string; logo?: string }[] = resume.education;
+const certifications: { name: string; issuer: string; date: string; logo?: string }[] = resume.certifications;
+const awards: { name: string; year: string; detail: string; logo?: string }[] = resume.awards;
 
 const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom Indonesia: UX writing, content strategy and ten years of advertising copywriting and scriptwriting.';
 ---
@@ -32,6 +39,14 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
       <p class="download no-print">
         <Button href={RESUME_PDF} download>Download resume (PDF)</Button>
       </p>
+      {/* For finding a part of a long page; each points at that section's heading. */}
+      <nav class="jump no-print" aria-label="Resume sections">
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#awards">Awards</a></li>
+        </ul>
+      </nav>
     </header>
 
     <section class="block" aria-labelledby="summary">
@@ -46,6 +61,9 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
       <div class="body">
         {resume.experience.map((job) => (
           <div class="entry">
+            {companyLogo(job.company) && (
+              <span class="mark no-print"><img src={companyLogo(job.company)} alt="" loading="lazy" {...logoSize(companyLogo(job.company)!, 1700, 20, 30)} /></span>
+            )}
             <h3 class="entry-role">{job.role}</h3>
             <p class="entry-org">{job.company}, {job.location}</p>
             <p class="entry-dates body-sm muted">{job.dates}</p>
@@ -69,8 +87,11 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
     <section class="block" aria-labelledby="education">
       <h2 class="headline-md" id="education">Education</h2>
       <div class="body">
-        {resume.education.map((entry) => (
+        {education.map((entry) => (
           <div class="entry">
+            {entry.logo && (
+              <span class="mark no-print"><img src={entry.logo} alt="" loading="lazy" {...logoSize(entry.logo, 2600, 20, 44)} /></span>
+            )}
             <h3 class="entry-role">{entry.degree}</h3>
             <p class="entry-org">{entry.school}</p>
             <p class="entry-dates body-sm muted">{entry.dates}</p>
@@ -83,8 +104,11 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
       <section class="block" aria-labelledby="certifications">
         <h2 class="headline-md" id="certifications">Certifications</h2>
         <div class="body">
-          {resume.certifications.map((cert) => (
+          {certifications.map((cert) => (
             <div class="entry">
+              {cert.logo && (
+                <span class="mark no-print"><img src={cert.logo} alt="" loading="lazy" {...logoSize(cert.logo, 1700, 20, 30)} /></span>
+              )}
               <h3 class="entry-role">{cert.name}</h3>
               <p class="entry-org">{cert.issuer}</p>
               <p class="entry-dates body-sm muted">{cert.date}</p>
@@ -97,9 +121,12 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
     <section class="block" aria-labelledby="awards">
       <h2 class="headline-md" id="awards">Awards</h2>
       <div class="body">
-        <ul class="bullets">
-          {resume.awards.map((award) => (
-            <li>{award.name}, {award.year}: {award.detail}</li>
+        <ul class="bullets awarded">
+          {awards.map((award) => (
+            <li>
+              <span class="mark no-print">{award.logo && <img src={award.logo} alt="" loading="lazy" {...logoSize(award.logo, 2200, 20, 32)} />}</span>
+              <span>{award.name}, {award.year}: {award.detail}</span>
+            </li>
           ))}
         </ul>
       </div>
@@ -140,6 +167,8 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
   @media screen {
     .reach .print-only { display: none; }
   }
+  .jump ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; column-gap: var(--space-gutter); }
+  .jump a { display: inline-flex; align-items: center; min-height: 44px; }
 
   /* Each section: its heading in the left columns, the content beside it, under a hairline.
      Space shows the structure: sections furthest apart, then roles, then a role's bullets. */
@@ -151,7 +180,8 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
     padding-block: var(--space-2xl);
     border-top: 1px solid var(--color-rule);
   }
-  .block h2 { grid-column: 1 / span 4; }
+  /* A jump link lands the heading just under the sticky menu, with its hairline gap kept. */
+  .block h2 { grid-column: 1 / span 4; scroll-margin-top: calc(var(--header-h) + var(--space-md)); }
   .body { grid-column: 5 / -1; display: flex; flex-direction: column; gap: calc(3 * var(--space-sm)); min-width: 0; }
   .summary { font-size: var(--text-lead); line-height: 1.55; max-width: 62ch; }
 
@@ -161,6 +191,16 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
   .entry-dates { margin-bottom: var(--space-sm); }
   .bullets { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: calc(1.5 * var(--space-xs)); max-width: 68ch; }
   .entry .bullets { margin-top: 0; }
+
+  /* Logos in ink, as on the home page; one box height so the lines under them stay level. */
+  .mark { display: flex; align-items: flex-end; height: 32px; }
+  .mark img { flex-shrink: 0; max-width: 100%; object-fit: contain; object-position: left bottom; filter: brightness(0); opacity: 0.88; }
+  .entry > .mark { height: auto; margin-bottom: var(--space-xs); }
+  @media screen {
+    .awarded { padding: 0; list-style: none; gap: var(--space-gutter); }
+    .awarded li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); column-gap: var(--space-sm); align-items: center; }
+    .awarded .mark { align-items: center; }
+  }
 
   .skills { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; font-size: 18px; line-height: 28px; }
   .skills li:not(:last-child)::after { content: ','; margin-right: 0.35em; }
