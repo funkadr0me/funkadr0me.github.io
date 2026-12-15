@@ -130,7 +130,7 @@ const links = [
     border-bottom: 2px solid transparent;
     transition: border-color var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
   }
-  .item:hover { border-bottom-color: var(--tertiary); color: var(--text); }
+  .item:hover { border-bottom-color: color-mix(in oklab, var(--claret) 40%, transparent); color: var(--text); }
   .item:not(.action)[aria-current] { color: var(--text); border-bottom-color: var(--claret); }
   /* The resume is a page of its own: outlined, and filled while you are on it. Its margin keeps it as far from
      "Contact" as the plain links are from each other. */
@@ -140,10 +140,11 @@ const links = [
     min-height: 48px; /* as tall as the page's buttons */
     margin-inline-start: var(--space-sm);
     padding: 0 var(--space-gutter);
-    border: 1px solid var(--primary);
+    border: 1px solid var(--claret);
     border-radius: var(--radius-sm);
+    color: var(--claret);
   }
-  .item.action:hover, .item.action[aria-current] { background: var(--primary); color: var(--neutral); border-color: var(--primary); }
+  .item.action:hover, .item.action[aria-current] { background: var(--claret); color: var(--neutral); border-color: var(--claret); }
   @media (max-width: 640px) {
     .id .role, .id .sep { display: none; } /* the name and the links are enough of a bar on a phone */
     .links { margin-inline: calc(-1 * var(--space-xs)); gap: 0; }
