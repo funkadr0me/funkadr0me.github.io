@@ -54,6 +54,7 @@ const heading = (wordSort.heading || title).replace('(and for)', '(and\u00a0for)
   /* Hallmark · dismissed 58 · the heading is the owner's own wording ("Sort out what I work with (and for)", eight words), set in the CMS, so the length is theirs to decide */
   /* Hallmark · dismissed 77 · the game is one tool on a page of its own (a title, a line of how-to, the board and the footer), like the resume, not a landing page, so two sections is the right size */
   /* Global: the tiles and bands are made by the script. The buttons use Button.astro's .btn. */
+  html, body { overflow-x: clip; } /* home.css sets this for the home page only */
   /* Wide: the words of the page and the score and buttons share the left column, the board takes the right. The
      score sits by the buttons that change it, level with the board's foot. Narrower: one column, in reading order. */
   .play {
