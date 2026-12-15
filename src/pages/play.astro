@@ -114,7 +114,10 @@ const heading = (wordSort.heading || title).replace('(and for)', '(and\u00a0for)
     .ws-panel { margin-top: var(--space-margin); }
   }
   @media (max-width: 40rem) {
-    .play { --tile-h: 64px; padding-block: var(--space-margin); }
+    /* iPhone Safari's floating toolbar covers the bottom 80px of the screen and stays up while the page is still, so the
+       buttons must end above it: everything but the tiles is 494px tall here, so the tiles take what is left of the screen
+       less that 80px and a 12px margin, between 44 (the smallest tap target) and 64px. A phone too short for that scrolls, which folds the toolbar away. */
+    .play { --tile-h: clamp(44px, calc((100svh - 587px) / 4), 64px); padding-block: var(--space-margin); }
     .play-head h1 { font-size: 32px; } /* two lines, so the buttons stay near the first screen */
     .play .lede { margin-top: var(--space-sm); }
     .ws-board { margin-top: var(--space-gutter); }
