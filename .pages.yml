@@ -256,7 +256,10 @@ content:
     format: json
     fields:
       - name: title
-        label: Name of the game
+        label: Name of the game (browser tab, search and screen readers)
+        type: string
+      - name: heading
+        label: Heading on the game page
         type: string
       - name: intro
         label: How to play, one line

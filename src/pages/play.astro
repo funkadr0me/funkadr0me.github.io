@@ -6,6 +6,7 @@ import '../components/Button.astro'; // for the shared .btn styles
 import { wordSort } from '../data/site';
 
 const { title, intro, groups } = wordSort;
+const heading = (wordSort.heading || title).replace('(and for)', '(and\u00a0for)'); // the brackets stay on one line
 ---
 
 <BaseLayout
@@ -13,20 +14,22 @@ const { title, intro, groups } = wordSort;
   description={`${title}, a small word game by Purna Anantha. ${intro} Four slips and the game is over.`}
 >
   <section class="container play">
-    <h1 class="headline-lg">{title}</h1>
-    <p class="body-lg lede">{intro}</p>
+    <div class="play-head">
+      <h1 class="headline-lg">{heading}</h1>
+      <p class="lede">{intro}</p>
+    </div>
 
     <div class="word-sort" data-word-sort={JSON.stringify(groups)}>
       <div class="ws-board" data-board role="group" aria-label="Words"></div>
-      <div class="ws-meta">
+      <div class="ws-panel">
         <p class="ws-tries"><span data-left>Mistakes left: 4</span><span class="ws-dots" data-dots aria-hidden="true"><span></span><span></span><span></span><span></span></span></p>
-        <p data-status role="status"></p>
-      </div>
-      <div class="ws-actions">
-        <button class="btn secondary" type="button" data-shuffle>Shuffle</button>
-        <button class="btn secondary" type="button" data-clear aria-disabled="true">Deselect all</button>
-        <button class="btn primary" type="button" data-submit aria-disabled="true">Submit</button>
-        <button class="btn primary" type="button" data-again hidden>Play again</button>
+        <p class="ws-status" data-status role="status"></p>
+        <div class="ws-actions">
+          <button class="btn secondary" type="button" data-shuffle>Shuffle</button>
+          <button class="btn secondary" type="button" data-clear aria-disabled="true">Deselect all</button>
+          <button class="btn primary" type="button" data-submit aria-disabled="true">Submit</button>
+          <button class="btn primary" type="button" data-again hidden>Play again</button>
+        </div>
       </div>
     </div>
 
@@ -45,10 +48,23 @@ const { title, intro, groups } = wordSort;
 
 <style is:global>
   /* Global: the tiles and bands are made by the script. The buttons use Button.astro's .btn. */
-  .play { max-width: calc(680px + 2 * var(--space-margin)); min-height: calc(100svh - var(--header-h)); padding-block: var(--space-2xl); }
-  .play .lede { margin: var(--space-sm) 0 var(--space-md); }
-
-  .word-sort { --tile-h: 76px; }
+  /* Wide: the words of the page and the score and buttons share the left column, the board takes the right. The
+     score sits by the buttons that change it, level with the board's foot. Narrower: one column, in reading order. */
+  .play {
+    --tile-h: clamp(76px, 12.5vh, 108px);
+    min-height: calc(100svh - var(--header-h));
+    padding-block: var(--space-2xl);
+    display: grid;
+    grid-template: "head board" auto "panel board" auto / minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: var(--space-2xl);
+    align-content: center;
+  }
+  .play-head { grid-area: head; }
+  .play-head h1 { font-size: var(--fs-title); line-height: 1.08; }
+  .play .lede { margin-top: var(--space-gutter); max-width: 28rem; font-size: var(--text-lead); line-height: 1.45; }
+  .word-sort { display: contents; }
+  .ws-board { grid-area: board; align-self: start; }
+  .ws-panel { grid-area: panel; align-self: end; margin-top: var(--space-md); }
   /* Four rows from the start, so nothing moves when the tiles arrive or a row becomes a band. */
   .ws-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: var(--tile-h); gap: var(--space-xs); min-height: calc(4 * var(--tile-h) + 3 * var(--space-xs)); perspective: 900px; }
   .ws-tile {
@@ -72,22 +88,31 @@ const { title, intro, groups } = wordSort;
   .ws-band[data-hue='3'] { background: var(--claret); }
   .ws-name { font-family: var(--font-display); font-size: 22px; line-height: 28px; }
 
-  .ws-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px var(--space-sm); min-height: 24px; margin-top: var(--space-sm); font-size: 14px; }
-  .ws-tries { display: flex; align-items: center; gap: var(--space-xs); color: var(--color-ink-2); }
-  .ws-dots { display: flex; gap: 6px; }
-  .ws-dots span { width: 10px; height: 10px; border: 1px solid var(--color-ink); border-radius: 50%; background: var(--color-ink); }
+  .ws-tries { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); padding-top: var(--space-sm); border-top: 1px solid var(--color-rule); }
+  .ws-dots { display: flex; gap: var(--space-xs); }
+  .ws-dots span { width: 16px; height: 16px; border: 1px solid var(--color-ink); border-radius: 50%; background: var(--color-ink); }
   .ws-dots .spent { background: transparent; }
 
+  /* The message keeps its line even when empty, so the buttons stay put. */
+  .ws-status { min-height: 28px; margin-top: var(--space-xs); font-size: var(--text-lead); line-height: 28px; }
   .ws-actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-top: var(--space-gutter); }
   .ws-actions .btn { cursor: pointer; }
   .ws-actions .btn[hidden] { display: none; }
 
+  /* A small laptop's left column is narrow: the three buttons share its width, so Submit stays in their row. */
+  @media (max-width: 75rem) { .ws-actions .btn { flex: 1 1 auto; min-width: 0; padding-inline: var(--space-xs); } }
+  @media (max-width: 60rem) {
+    .play { --tile-h: 76px; max-width: calc(680px + 2 * var(--space-margin)); grid-template: "head" auto "board" auto "panel" auto / minmax(0, 1fr); align-content: start; }
+    .ws-board { margin-top: var(--space-md); }
+    .ws-panel { margin-top: var(--space-margin); }
+  }
   @media (max-width: 40rem) {
-    .play { padding-block: var(--space-md); }
-    .word-sort { --tile-h: 64px; }
+    .play { --tile-h: 64px; padding-block: var(--space-margin); }
+    .play-head h1 { font-size: 32px; } /* two lines, so the buttons stay near the first screen */
+    .play .lede { margin-top: var(--space-sm); }
+    .ws-board { margin-top: var(--space-gutter); }
+    .ws-panel { margin-top: var(--space-gutter); }
     .ws-tile { font-size: 16px; }
-    /* The message keeps a line of its own, so the buttons stay put when a long one appears. */
-    .ws-meta { display: grid; grid-template-rows: 24px 24px; }
     .ws-actions .btn { flex: 1 1 0; min-width: 0; padding-inline: var(--space-xs); }
   }
 
