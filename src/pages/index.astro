@@ -18,7 +18,7 @@ const current = projects.filter((project) => project.era === 'now');
 const cases = current.filter((project) => !project.strip);
 const earlier = current.filter((project) => project.strip);
 const writing = await getWriting();
-const writingSection = writing.length >= WRITING_SECTION_MIN; // otherwise the pieces get a line in the About band
+const writingSection = writing.length >= WRITING_SECTION_MIN; // until then the home page doesn't list them
 
 // Verbs and nouns turn in the headline like a split-flap board (src/scripts/flip-headline.ts); the static page shows the first of each.
 const { verbs, nouns } = settings;
@@ -27,8 +27,6 @@ const headline = `${first.verb} ${first.noun} ${settings.headlineTail}`;
 // The easter egg sits on the tail's closing period (src/scripts/egg.ts).
 const eggTail = settings.headlineTail.endsWith('.') ? settings.headlineTail.slice(0, -1) : '';
 const eggTip = wordSort.tip;
-const roles = settings.roles.length ? settings.roles : [settings.label];
-const rolesSentence = roles.length > 1 ? `${roles.slice(0, -1).join(', ')} and ${roles.at(-1)}` : roles[0];
 
 // A value like "Medium · Bukalapak Product Design" is shown one part to a line.
 const parts = (value: string) => value.split(' · ');
@@ -95,15 +93,6 @@ const companies = experience.flatMap((job) => parts(job.org));
         <div class="about-text">
           {settings.about.split(/\n+/).filter(Boolean).map((paragraph) => <p>{paragraph}</p>)}
         </div>
-        {!writingSection && writing.length > 0 && (
-          <p class="about-writing">
-            I also write about the craft:{' '}
-            {writing.map((post, i) => (
-              <>{i > 0 && (i === writing.length - 1 ? ' and ' : ', ')}<a href={post.href}>{post.title}</a></>
-            ))}.
-          </p>
-        )}
-        <p class="roles">{rolesSentence}.</p>
       </div>
       {/* Where Purna worked and what the work won, on the same screen as the story (December 14, 2026: About and
           Experience became one screen; the full history is on the resume page, which the nav links). */}

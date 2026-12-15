@@ -13,7 +13,7 @@ export const ids = (site: URL) => ({
   person: absolute('/#person', site),
 });
 
-// The roles line ("UX writer", "content designer"...) as crafts ("UX writing", "Content design"...),
+// The roles in settings.json ("UX writer", "content designer"...) as crafts ("UX writing", "Content design"...),
 // then the resume's skills that aren't among them.
 const crafts = settings.roles.map((role) => {
   const craft = role.replace(/writer$/, 'writing').replace(/designer$/, 'design').replace(/strategist$/, 'strategy');
