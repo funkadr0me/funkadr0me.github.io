@@ -126,4 +126,9 @@ const heading = (wordSort.heading || title).replace('(and for)', '(and\u00a0for)
   .motion .ws-tile.nudge { animation: ws-nudge 360ms var(--ease-out); }
   @keyframes ws-unfold { from { transform: rotateX(-90deg); } to { transform: none; } }
   @keyframes ws-nudge { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+  /* The .motion class is already off under reduced motion (BaseLayout), so this changes nothing for a visitor; it states the fallback in the stylesheet itself. */
+  @media (prefers-reduced-motion: reduce) {
+    .ws-tile, .motion .ws-tile.fold { transition: none; }
+    .motion .ws-band, .motion .ws-tile.nudge { animation: none; }
+  }
 </style>
