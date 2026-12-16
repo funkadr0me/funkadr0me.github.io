@@ -1,4 +1,6 @@
 ---
+import ClaretDot from './ClaretDot.astro';
+
 interface Props {
   title: string;
   id?: string;
@@ -8,7 +10,7 @@ const { title, id } = Astro.props;
 ---
 
 <div class="head" data-reveal>
-  <h2 class="headline-lg" id={id}>{title}</h2>
+  <h2 class="headline-lg" id={id}><ClaretDot text={title} /></h2>
   <div class="aside body-sm muted"><slot /></div>
 </div>
 

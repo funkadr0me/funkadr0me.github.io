@@ -259,7 +259,7 @@ html.motion [data-wipe] {
 /* The headline's period is an easter egg -------------- */
 /* A claret period that links to the Word sort game. Its tap area is 44px at least, centred on the dot.
    It pulses three times once the first headline change has landed (under five seconds, so no pause
-   control is needed), then stays still; a visitor who has found it never sees the pulse again.
+   control is needed) on every visit, and stops early once the visitor hovers, focuses or taps it.
    Hover or keyboard focus shows the tooltip; on a touchscreen the first tap shows it and the second opens
    the game (egg.ts). Esc closes it. The tooltip's words come from data-tip, so they aren't page text. */
 .egg {

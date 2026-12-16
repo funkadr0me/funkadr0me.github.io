@@ -5,6 +5,7 @@ import Email from '../components/Email.astro';
 import ScrollCue from '../components/ScrollCue.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import SectionHeader from '../components/SectionHeader.astro';
+import ClaretDot from '../components/ClaretDot.astro';
 import { settings, getProjects, getWriting, experience, awards, companyLogos, logoSize, links, wordSort, WRITING_SECTION_MIN } from '../data/site';
 import { PORTRAIT_WIDTHS, responsive } from '../data/pictures';
 
@@ -66,7 +67,7 @@ const companies = experience.flatMap((job) => parts(job.org));
 
   <!-- Work -->
   <section class="container section" id="work">
-    <SectionHeader title="Words at work">Product writing since 2018, ads and TV scripts before&nbsp;that</SectionHeader>
+    <SectionHeader title="Words at work.">Product writing since 2018, ads and TV scripts before&nbsp;that</SectionHeader>
     <div class:list={['index cards', { five: cases.length >= 5 }]}>
       {cases.map((project, i) => <ProjectCard project={project} index={i} lead={i === 0} />)}
     </div>
@@ -137,7 +138,7 @@ const companies = experience.flatMap((job) => parts(job.org));
   <!-- Contact: on paper, between the claret About band and the claret footer; with the footer it makes the last screen -->
   <section class="contact" id="contact">
     <div class="container contact-inner">
-      <h2 class="headline-display">{settings.contactHeadline}</h2>
+      <h2 class="headline-display"><ClaretDot text={settings.contactHeadline} /></h2>
       <div class="contact-body grid-12">
         <p class="contact-text">
           {settings.contactText}
