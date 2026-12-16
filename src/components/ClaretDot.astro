@@ -1,0 +1,13 @@
+---
+// A heading's text with its closing period in claret, like the hero headline's. Text without one shows as it is.
+interface Props { text: string }
+
+const { text } = Astro.props;
+const dotted = text.endsWith('.');
+---
+
+{dotted ? text.slice(0, -1) : text}{dotted && <span class="claret-dot">.</span>}
+
+<style>
+  .claret-dot { color: var(--claret); }
+</style>

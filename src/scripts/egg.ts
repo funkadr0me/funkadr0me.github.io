@@ -1,22 +1,17 @@
 // The headline's period is an easter egg that opens the Word sort game.
-// Pulses three times once the first headline change has landed (motion only), unless the visitor has found
-// it before. On a touchscreen the first tap shows the tooltip and the second follows the link. Esc closes it.
+// Pulses three times on every visit, once the first headline change has landed (motion only), and stops as soon as
+// the visitor hovers, focuses or taps it. On a touchscreen the first tap shows the tooltip and the second follows the link. Esc closes it.
 
-const FOUND = 'egg-found';
 const PULSE_AFTER_MS = 4200; // the first headline change starts at 2.6s and takes about a second
 
 export function initEgg() {
   const egg = document.querySelector<HTMLAnchorElement>('[data-egg]');
   if (!egg) return;
 
-  const found = () => {
-    egg.removeAttribute('data-pulse');
-    try { localStorage.setItem(FOUND, '1'); } catch { /* private mode: it just pulses again next time */ }
-  };
-  let seen = false;
-  try { seen = localStorage.getItem(FOUND) === '1'; } catch { /* ignore */ }
-  if (!seen && document.documentElement.classList.contains('motion')) {
-    setTimeout(() => { if (!egg.matches(':hover')) egg.setAttribute('data-pulse', ''); }, PULSE_AFTER_MS);
+  let touched = false; // this visit only
+  const found = () => { touched = true; egg.removeAttribute('data-pulse'); };
+  if (document.documentElement.classList.contains('motion')) {
+    setTimeout(() => { if (!touched) egg.setAttribute('data-pulse', ''); }, PULSE_AFTER_MS);
     egg.addEventListener('animationend', () => egg.removeAttribute('data-pulse'), { once: true });
   }
 
