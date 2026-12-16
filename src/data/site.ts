@@ -32,7 +32,7 @@ export interface Project {
   thumbAlt?: string;
   blockText?: string;
   tags: { label: string; tone: TagTone }[];
-  era: 'now' | 'earlier';   // 'earlier' work is listed on /work/advertising-and-scriptwriting/, not the home page
+  era: 'now' | 'earlier';   // 'earlier' work is listed on /work/advertising/, not the home page
   strip: boolean;           // earlier work: a row on its own screen after the case cards
 }
 

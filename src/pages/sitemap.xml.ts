@@ -8,7 +8,7 @@ export const GET: APIRoute = async ({ site }) => {
     '/',
     '/resume/',
     '/play/',
-    '/work/advertising-and-scriptwriting/',
+    '/work/advertising/',
     ...(await getProjectEntries()).filter(hasWriteUp).map((entry) => workUrl(entry.id)),
     ...(await getWritingEntries()).filter(hasWriteUp).map((entry) => writingUrl(entry.id)),
   ];

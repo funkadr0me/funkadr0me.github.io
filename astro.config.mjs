@@ -8,4 +8,6 @@ export default defineConfig({
   // domain set in that repository's Settings → Pages (see README).
   site: 'https://purnadyka.com',
   integrations: [imageSizes()],
+  // The advertising page was renamed on December 16, 2026; its old address had been shared, so it forwards.
+  redirects: { '/work/advertising-and-scriptwriting': '/work/advertising/' },
 });

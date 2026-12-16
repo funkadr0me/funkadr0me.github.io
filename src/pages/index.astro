@@ -11,7 +11,7 @@ import { PORTRAIT_WIDTHS, responsive } from '../data/pictures';
 
 const projects = await getProjects();
 const portrait = settings.portrait ? await responsive(settings.portrait, PORTRAIT_WIDTHS) : undefined;
-// Earlier work lives on its own page (/work/advertising-and-scriptwriting/), reached from the archive row.
+// Earlier work lives on its own page (/work/advertising/), reached from the archive row.
 const current = projects.filter((project) => project.era === 'now');
 // The case cards share one row on a wide screen: four across, five once there are five. A `strip` project (the
 // advertising archive, the Jalan Sesama case) is earlier work: it gets its own screen after Work, two wide cards

@@ -13,7 +13,7 @@ tags:
   tone: ink
 - label: Digital advertising
   tone: ink
-link: /work/advertising-and-scriptwriting/
+link: /work/advertising/
 linkLabel: Browse the advertising archive
 strip: true
 ---

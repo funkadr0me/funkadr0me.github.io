@@ -9,7 +9,7 @@ import { ids } from '../../data/schema';
 const projects = await getProjects();
 const pieces = projects.filter((project) => project.era === 'earlier');
 // A shared link shows the picture of this page's own card on the home page.
-const card = projects.find((project) => project.href === '/work/advertising-and-scriptwriting/');
+const card = projects.find((project) => project.href === '/work/advertising/');
 // Structured data lists the pieces as works Purna contributed to (data/schema.ts).
 const personId = ids(Astro.site!).person;
 ---
@@ -18,8 +18,8 @@ const personId = ids(Astro.site!).person;
   title="Advertising"
   kicker="2008 to 2018"
   description="Before UX writing, I spent ten years making people stop and look, in thirty seconds or a single page. Here are nine of my favorites."
-  backHref="/#work"
-  backLabel="Advertising"
+  backHref="/#earlier"
+  backLabel="All work"
   image={card?.thumb}
   imageAlt={card?.thumbAlt}
   schema={{
