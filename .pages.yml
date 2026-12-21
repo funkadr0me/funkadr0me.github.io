@@ -301,6 +301,10 @@ content:
     format: json
     fields:
       - name: name
+        label: Name on the page
+        type: string
+      - name: fullName
+        label: Full name in the PDF (the page shows the name above)
         type: string
       - name: title
         label: Line under the name (current role)
