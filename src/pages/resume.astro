@@ -29,7 +29,6 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
     <header class="masthead">
       {/* The page says the name Purna goes by; the PDF, the copy that goes into applications, says the full one. */}
       <h1 class="headline-lg"><span class="no-print">{resume.name}</span><span class="print-only">{resume.fullName}</span></h1>
-      <p class="title body-lg">{resume.title}</p>
       <ul class="reach" aria-label="Contact">
         <li>{resume.location}</li>
         <li class="print-only"><Email /></li>
@@ -160,9 +159,8 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
 <style>
   .resume { padding-block: var(--space-2xl) var(--space-xl); }
 
-  /* Name, current role, location, download. The other contact lines under the name are the PDF's. */
+  /* Name, location, download. The other contact lines under the name are the PDF's. */
   .masthead { display: flex; flex-direction: column; gap: var(--space-sm); padding-bottom: var(--space-md); }
-  .title { color: var(--secondary); }
   .reach { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px var(--space-gutter); }
   .download { margin-top: var(--space-xs); }
   @media screen {
@@ -235,7 +233,6 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
     .resume { max-width: none; padding: 0; }
     .resume .masthead { gap: 3pt; padding-bottom: 8pt; }
     .resume .headline-lg { font-size: 26pt; line-height: 1.1; letter-spacing: 0; }
-    .resume .title { font-size: 11.5pt; line-height: 1.3; }
     .resume .reach { gap: 0 14pt; font-size: 9pt; }
 
     .resume .block { display: block; padding-block: 6pt 0; border-top: 0.75pt solid var(--tertiary); margin-top: 6pt; }
