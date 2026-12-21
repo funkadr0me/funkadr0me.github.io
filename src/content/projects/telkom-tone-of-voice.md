@@ -6,7 +6,7 @@ cardSummary: "I led the hub that helped products find their own voice."
 cardLabel: Read the Telkom voice case
 order: 1
 tone: claret
-role: Head and team lead, UX Writer Hub
+role: Team lead, UX Writer Hub
 cardRole: UX Writer Hub lead
 timeline: June 2024 to July 2025
 team: The hub's writers, with product, business and account teams

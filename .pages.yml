@@ -306,9 +306,6 @@ content:
       - name: fullName
         label: Full name in the PDF (the page shows the name above)
         type: string
-      - name: title
-        label: Line under the name (current role)
-        type: string
       - name: location
         type: string
       - name: website
