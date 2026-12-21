@@ -27,7 +27,8 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
 <BaseLayout title="Resume • Purna Anantha" description={description} schema={{ type: 'ProfilePage' }}>
   <div class="container resume">
     <header class="masthead">
-      <h1 class="headline-lg">{resume.name}</h1>
+      {/* The page says the name Purna goes by; the PDF, the copy that goes into applications, says the full one. */}
+      <h1 class="headline-lg"><span class="no-print">{resume.name}</span><span class="print-only">{resume.fullName}</span></h1>
       <p class="title body-lg">{resume.title}</p>
       <ul class="reach" aria-label="Contact">
         <li>{resume.location}</li>
@@ -165,7 +166,7 @@ const description = 'Resume of Purna Anantha, Head of UX Writer Hub at Telkom In
   .reach { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px var(--space-gutter); }
   .download { margin-top: var(--space-xs); }
   @media screen {
-    .reach .print-only { display: none; }
+    .masthead .print-only { display: none; }
   }
   .jump ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; column-gap: var(--space-gutter); }
   .jump a { display: inline-flex; align-items: center; min-height: 44px; }
