@@ -1,6 +1,6 @@
 # Bintang Kloset
 
-Digital idea, Daun Muda Award 2009 finalist. Copywriter, with an Ogilvy & Mather art director. 2009.
+Digital idea, Daun Muda Award 2009 finalist. Copywriter, Redworks Jakarta (Ogilvy Group), with an art director partner. 2009.
 
 ![The entry board: There is a star behind the toilet door.](daun-muda-2009.png)
 
@@ -14,7 +14,7 @@ The entry was a finalist at the Daun Muda Award (Citra Pariwara) 2009. The board
 
 Questions for Purna before this goes out
 
-- Purna is credited as copywriter and the partner as art director (the partner's public Behance, Toilet Idol). Which agency should show: Redworks or Ogilvy & Mather?
+- Purna is credited as copywriter and the partner as art director (the partner's public Behance, Toilet Idol).
 - The board's claims about the launch come from the entry itself; keep them labeled as such.
 
 Source: the old Tumblr archive post, December 2026. Facts not in that post are marked above as questions.

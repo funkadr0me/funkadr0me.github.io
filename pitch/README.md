@@ -7,9 +7,9 @@ This folder is outside `src/` and `public/`, so the site build never publishes i
 | Folder | Piece | Agency, year | Status |
 |---|---|---|---|
 | xl-prioritas | XL Prioritas film | J. Walter Thompson, 2017 | Done |
-| ponds-teens-concert | Pond's Teens Concert launch | Redworks, 2009 | Draft, role to confirm |
+| ponds-teens-concert | Pond's Teens Concert launch | Redworks, 2009 | Draft; copywriter confirmed |
 | cimb-niaga | Mikro Laju naming | Redworks, 2009 | Draft; the name is Purna's, the tagline unconfirmed |
-| daun-muda-shower-singers | Bintang Kloset | Redworks, 2009 | Draft; copywriter confirmed, agency name to confirm |
+| daun-muda-shower-singers | Bintang Kloset | Redworks, 2009 | Draft; copywriter and agency confirmed |
 | philips-led | One lamp, long life | Ogilvy, 2013 | Draft; Purna's last project at Ogilvy, part to confirm |
 | dancow-actigo | Dancow Actigo | Ogilvy, 2012 | Draft; Purna wrote the film |
 | dancow-batita | Dancow Batita, Ulang Tahun | Ogilvy, 2012 | Draft; Purna wrote the film |

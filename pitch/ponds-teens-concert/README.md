@@ -12,7 +12,7 @@ The billboard shows the first edition: a one-day concert with more than a dozen 
 
 Questions for Purna before this goes out
 
-- What exactly did Purna write (line, name, copy, script)?
+- Which pieces of the launch did Purna write (lines, copy, script)? Role confirmed: copywriter.
 - What did the concert grow into, in numbers (attendance, editions)? None are in the archive, so none are claimed.
 - Is the 2012 claim about the foundation still true?
 
