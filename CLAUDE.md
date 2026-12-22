@@ -87,6 +87,7 @@ src/data/schema.ts             structured data (schema.org JSON-LD) for search e
 src/pages/resized/[...file].ts makes those copies at build
 src/integrations/image-sizes.mjs adds width and height to pictures after the build
 prototypes/                    standalone HTML experiments — not part of the build
+pitch/                         one-page sheets for work not on the site (a README and a PDF per piece), to pull and send for pitches; outside src/ and public/, so never published by the build, but the repo is public (December 22, 2026)
 ```
 
 ## Home page layout (Hallmark redesign, full depth)
