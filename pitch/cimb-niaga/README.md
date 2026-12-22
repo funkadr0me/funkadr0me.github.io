@@ -12,7 +12,7 @@ Purna came up with the name, Mikro Laju, and wrote in the old archive post that 
 
 Questions for Purna before this goes out
 
-- Did Purna also write the line, Langkah Maju Usaha?
+- Purna may have written the line, Langkah Maju Usaha, but is not sure. Until confirmed, the sheet claims only the name.
 - Did Mikro Laju launch and is it still in use? Not shown in the archive.
 - Who designed the logo (name only if Purna wants it)?
 

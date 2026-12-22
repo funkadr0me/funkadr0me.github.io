@@ -6,13 +6,13 @@ This folder is outside `src/` and `public/`, so the site build never publishes i
 
 | Folder | Piece | Agency, year | Status |
 |---|---|---|---|
-| xl-prioritas | XL Prioritas film | J. Walter Thompson, 2017 | Done; one still unconfirmed |
+| xl-prioritas | XL Prioritas film | J. Walter Thompson, 2017 | Done |
 | ponds-teens-concert | Pond's Teens Concert launch | Redworks, 2009 | Draft, role to confirm |
-| cimb-niaga | Mikro Laju naming | Redworks, 2009 | Draft, tagline authorship to confirm |
-| daun-muda-shower-singers | Bintang Kloset | Redworks, 2009 | Draft, which half was Purna's |
-| philips-led | One lamp, long life | Ogilvy, 2013 | Draft, date and role to confirm |
-| dancow-actigo | Dancow Actigo | Ogilvy, 2012 | Draft, role to confirm |
-| dancow-batita | Dancow Batita, Ulang Tahun | Ogilvy, 2012 | Draft, role to confirm |
+| cimb-niaga | Mikro Laju naming | Redworks, 2009 | Draft; the name is Purna's, the tagline unconfirmed |
+| daun-muda-shower-singers | Bintang Kloset | Redworks, 2009 | Draft; copywriter confirmed, agency name to confirm |
+| philips-led | One lamp, long life | Ogilvy, 2013 | Draft; Purna's last project at Ogilvy, part to confirm |
+| dancow-actigo | Dancow Actigo | Ogilvy, 2012 | Draft; Purna wrote the film |
+| dancow-batita | Dancow Batita, Ulang Tahun | Ogilvy, 2012 | Draft; Purna wrote the film |
 | net-radio | NET suhur and game-show radio | Colman Ideas, 2014-2015 | Draft; the MP3s live outside the repo |
 
 Sources: the old Tumblr archive (December 2026) and the resume. A fact that is in neither is listed as a question in that folder's README, not written as a claim.
